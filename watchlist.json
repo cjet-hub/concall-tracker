@@ -1,0 +1,9 @@
+{
+  "stocks": [
+    { "ticker": "CENTUM", "name": "Centum Electronics", "market": "IN" },
+    { "ticker": "BEL", "name": "Bharat Electronics", "market": "IN" },
+    { "ticker": "APARINDS", "name": "Apar Industries", "market": "IN" },
+    { "ticker": "SCI", "name": "Shipping Corporation of India", "market": "IN" },
+    { "ticker": "ETERNAL", "name": "Eternal (Zomato)", "market": "IN" }
+  ]
+}

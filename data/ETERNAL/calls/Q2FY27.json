@@ -1,0 +1,669 @@
+{
+  "ticker": "ETERNAL",
+  "name": "Eternal (Zomato)",
+  "quarter": "Q2FY27",
+  "call_date": "2026-10-21",
+  "result_date": "2026-10-21",
+  "previous_call": "Q1FY27",
+  "compared_with": {
+    "Q1FY27": "2026-12-14T10:52:44"
+  },
+  "sources": {
+    "transcript": {
+      "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_27102026165119_Transcript_of_the_earnings_conference_call_September_2026signed.pdf",
+      "page": null,
+      "sha256": "9931c3faaf726bb02fb810dd4f5ac7736798429430675b7d53bc22687896c980",
+      "pages": 16
+    },
+    "presentation": {
+      "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_21102026152512_SHLsigned.pdf",
+      "page": null
+    },
+    "press_release": null,
+    "results": {
+      "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_21102026152051_OutcomeSIGNED.pdf",
+      "page": null
+    }
+  },
+  "participants": {
+    "management": [
+      "Albinder Singh Dhindsa",
+      "Akshant Goyal",
+      "Kunal Swarup"
+    ],
+    "analysts": [
+      "Garima Mishra",
+      "Aditya Soman",
+      "Jignanshu Gor",
+      "Gaurav Malhotra",
+      "Manish Adukia",
+      "Gaurav Rateria",
+      "Swapnil Potdukhe",
+      "Rishi Jhunjhunwala",
+      "Vijit Jain",
+      "Abhisek Banerjee"
+    ]
+  },
+  "summary": [
+    {
+      "text": "Blinkit (quick commerce) will open stores faster from the October-December quarter, and management does not expect this to hurt margins in the short term.",
+      "evidence": [
+        {
+          "quote": "What we are saying here is that as we accelerate store addition, which is starting OND, we don't expect that to hit the margins in the short term.",
+          "page": 8,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Most of the new Blinkit stores will be in smaller cities, where management says stores are paying back well.",
+      "evidence": [
+        {
+          "quote": "Directionally, we've also mentioned in the letter that the bulk of the expansion of these new stores will be in smaller cities.",
+          "page": 4,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "What we have seen so far is that the economics are pretty robust. Paybacks are extremely good in these markets.",
+          "page": 5,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Each Blinkit store sells about INR 9 lakh a day (net order value), against a steady-state guide of about INR 11 lakh.",
+      "evidence": [
+        {
+          "quote": "We gave guidance last time that in steady state it could get to about INR 11 lakh per day per store. We are at INR 9 lakh today.",
+          "page": 12,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Food delivery margins should stay roughly flat for the next 1 or 2 years because management is putting the surplus back into growth.",
+      "evidence": [
+        {
+          "quote": "It's hard to project or comment on margin trajectory every quarter but broadly, over the next 1 or 2 years, we expect the margins to remain flattish.",
+          "page": 3,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "The main risk is tougher competition in food delivery, which rose last quarter, partly because of Zomato's own spending.",
+      "evidence": [
+        {
+          "quote": "Generally, the competitive intensity last quarter in food delivery was higher compared to the previous few quarters, and partly also driven by Zomato.",
+          "page": 3,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "guidance": [
+    {
+      "key": "quick_commerce_long_term_ebitda_margin",
+      "metric": "ebitda_margin",
+      "label": "Quick commerce long-term margin",
+      "value": "margins will continue expanding",
+      "period": "Longer term",
+      "status": "maintained",
+      "note": "Vaguer than last call: management repeated only the direction and did not restate the 6% target.",
+      "evidence": [
+        {
+          "quote": "Longer term, of course, margins will continue expanding, but we don't expect that there should be a short-term margin reduction on account of accelerated store addition.",
+          "page": 8,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": {
+        "quarter": "Q1FY27",
+        "value": "6%",
+        "period": "Long term"
+      }
+    },
+    {
+      "key": "quick_commerce_capex_per_store",
+      "metric": "capex",
+      "label": "Quick commerce capex per store (including warehousing)",
+      "value": "a blended number",
+      "period": "Going forward",
+      "status": "maintained",
+      "note": "The INR 2.5 crore figure was cited by the analyst, not restated by management. Management stood by the guidance and said it already assumes a large share of Tier 2 stores.",
+      "evidence": [
+        {
+          "quote": "That's a blended number, Abhisek. That guidance was given keeping in mind that a large part of our expansion will happen in Tier 2 cities.",
+          "page": 15,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": {
+        "quarter": "Q1FY27",
+        "value": "lower than INR 2.5 crore",
+        "period": "Going forward"
+      }
+    },
+    {
+      "key": "quick_commerce_nov_per_store_per_day",
+      "metric": "other",
+      "label": "Blinkit net order value (NOV) per store per day",
+      "value": "about INR 11 lakh per day per store",
+      "period": "Steady state",
+      "status": "new",
+      "note": "New to this tracker, but management says it gave this guidance last time. It expects the figure to rise over time, though not in a straight line, and would not commit to a continuous rise.",
+      "evidence": [
+        {
+          "quote": "Basis what we know today, yes, we think NOV per day should go up. We gave guidance last time that in steady state it could get to about INR 11 lakh per day per store.",
+          "page": 12,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "quick_commerce_near_term_margin",
+      "metric": "ebitda_margin",
+      "label": "Quick commerce margin during faster store addition",
+      "value": "we don't expect that to hit the margins",
+      "period": "Short term, from the October-December quarter",
+      "status": "new",
+      "note": "Directional only; no margin figure was given.",
+      "evidence": [
+        {
+          "quote": "What we are saying here is that as we accelerate store addition, which is starting OND, we don't expect that to hit the margins in the short term.",
+          "page": 8,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "food_delivery_margin",
+      "metric": "ebitda_margin",
+      "label": "Food delivery margin",
+      "value": "flattish",
+      "period": "Next 1 or 2 years",
+      "status": "new",
+      "note": "Management is aiming for higher absolute Adjusted EBITDA rather than a higher percentage margin.",
+      "evidence": [
+        {
+          "quote": "It's hard to project or comment on margin trajectory every quarter but broadly, over the next 1 or 2 years, we expect the margins to remain flattish.",
+          "page": 3,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "quick_commerce_net_working_capital_days",
+      "metric": "working_capital",
+      "label": "Quick commerce net working capital days",
+      "period": "Steady state",
+      "value": null,
+      "status": "not_repeated",
+      "note": "The 12-day steady-state figure did not come up. Asked about working capital, management said only that it expects no further change from the mix of owned inventory (1P).",
+      "previous": {
+        "quarter": "Q1FY27",
+        "value": "12 days",
+        "period": "Steady state",
+        "evidence": [
+          {
+            "quote": "The 12 days that we are saying here is a steady-state estimate right now.",
+            "page": 12,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ]
+      },
+      "replaced_by": null,
+      "mentions_in_this_call": {
+        "working capital": 2,
+        "days": 0,
+        "12 days": 0,
+        "inventory": 1,
+        "1P": 3
+      },
+      "evidence": [
+        {
+          "quote": "we are at that steady state now where about 90-95% is 1P, and we don't expect any more incremental working capital change on that account",
+          "page": 5,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "key": "quick_commerce_naov",
+      "metric": "other",
+      "label": "Blinkit net average order value (NAOV)",
+      "period": "Going forward",
+      "value": null,
+      "status": "not_repeated",
+      "note": "Management gave no outlook for NAOV. It only explained what is holding it stable now: wider assortment in tier 1 cities offsets lower order values in tier 2.",
+      "previous": {
+        "quarter": "Q1FY27",
+        "value": "remain in the same range",
+        "period": "Going forward",
+        "evidence": [
+          {
+            "quote": "That accounts for seasonality for Q1, and we broadly expect NAOVs to remain in the same range.",
+            "page": 6,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ]
+      },
+      "replaced_by": null,
+      "mentions_in_this_call": {
+        "NAOV": 3,
+        "AOV": 0,
+        "order value": 0,
+        "same range": 0
+      },
+      "evidence": [
+        {
+          "quote": "Most of the offset for the NAOV is assortment expansion in tier 1 cities, which leads to higher NAOVs in tier 1, and that balances out some of the lower NAOVs from tier 2 cities.",
+          "page": 14,
+          "speaker": "Albinder Singh Dhindsa",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "key_numbers": [
+    {
+      "metric": "other",
+      "label": "Blinkit net order value per store per day",
+      "value": "INR 9 lakh",
+      "period": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "We gave guidance last time that in steady state it could get to about INR 11 lakh per day per store. We are at INR 9 lakh today.",
+          "page": 12,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "volume",
+      "label": "Blinkit monthly transacting users (MTU)",
+      "value": "37 million",
+      "period": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "What we're saying here is that the MTU addition can still be meaningful from here. Now whether the 37 million becomes 350 million as you are saying, or 100 million or 200 million, we honestly have no point of view on that.",
+          "page": 11,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "other",
+      "label": "Share of quick commerce that is owned inventory (1P)",
+      "value": "about 90-95%",
+      "period": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "we are at that steady state now where about 90-95% is 1P, and we don't expect any more incremental working capital change on that account",
+          "page": 5,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "new_promises": [
+    {
+      "text": "Start adding Blinkit stores at a faster pace from the October-December 2026 quarter.",
+      "due_text": "starting OND",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "What we are saying here is that as we accelerate store addition, which is starting OND, we don't expect that to hit the margins in the short term.",
+          "page": 8,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "ETERNAL-Q2FY27-P1"
+    },
+    {
+      "text": "Launch dark.ai, the AI product for power users that is now in an internal pilot.",
+      "due_text": "a few months away from launch",
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "We are still a few months away from launch, so we'll see how the go-to-market is.",
+          "page": 5,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "ETERNAL-Q2FY27-P2"
+    },
+    {
+      "text": "Release a much better version of the AI chat bot in the Zomato app.",
+      "due_text": "in the coming weeks and months",
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "But we are iterating on it, so you will see a much better product in the coming weeks and months.",
+          "page": 13,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "ETERNAL-Q2FY27-P3"
+    }
+  ],
+  "promise_updates": [
+    {
+      "id": "ETERNAL-Q1FY27-P1",
+      "status": "not_mentioned",
+      "note": "Nugget was named in passing as one of the enterprise AI bets, but management gave no new detail on it and did not refer to the promised disclosure. It said the next 12 months should show whether its AI products become meaningful. Only one of the 'couple of more quarters' has passed.",
+      "new_due_quarter": null,
+      "evidence": [],
+      "verified": true,
+      "check_note": "",
+      "mentions_in_this_call": {
+        "Nugget": 1,
+        "enterprise AI": 3,
+        "thesis": 0,
+        "share more": 0
+      }
+    }
+  ],
+  "qa": {
+    "themes": [
+      {
+        "theme": "Faster Blinkit store expansion into smaller cities",
+        "summary": "Analysts asked why management is confident enough to speed up store openings, and whether small-town stores make money. Management said competition is now easier to read, paybacks in these markets are strong and being first helps lock in users.",
+        "evidence": [
+          {
+            "quote": "But now, as we mentioned last time also, competition is more predictable now, and that provides an opportunity for us to become more aggressive on infrastructure expansion.",
+            "page": 7,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Blinkit growth and the FY29 profit goal",
+        "summary": "Management confirmed an analyst's reading that year-on-year NOV growth should pick up from the December quarter. It also maintained the FY29 Adjusted EBITDA guidance, which the analyst put at $1 billion, while stressing that it is early in the three-year journey.",
+        "evidence": [
+          {
+            "quote": "It's very early on that three-year journey; we're still two quarters in, so I don't want to jump too much into the future. We maintain that guidance as of now.",
+            "page": 8,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Food delivery: growth over margin",
+        "summary": "Analysts asked whether margins have peaked and whether holding them flat is a response to new rivals. Management said the main aim is to expand the market and grow absolute profit, not the percentage margin.",
+        "evidence": [
+          {
+            "quote": "What we're trying to do here is expand the market and expand the growth for the business, which eventually leads to higher growth on absolute Adjusted EBITDA profits. That's what we're trying to solve for, not the percentage margin.",
+            "page": 9,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "dark.ai: what it is and what it will cost",
+        "summary": "Several analysts asked about the business model and spending. It is an application built on fine-tuned open-source models, has no revenue yet and is not expected to need meaningful capex unless demand is very strong. Management calls it a zero-to-one bet that it will shut if it fails.",
+        "evidence": [
+          {
+            "quote": "They're not very meaningful at this stage, and we don't expect the capex or cost to become meaningful, at least as of now, unless, of course, we receive a blockbuster response to this product.",
+            "page": 4,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "But if it doesn't work, it's something we'll kill.",
+            "page": 8,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Blinkit costs and flat contribution margin",
+        "summary": "Analysts asked why indirect costs are rising quickly and why higher sales per store have not lifted contribution margin. Management pointed to new-store investment, larger stores, product mix and variable technology costs, and said overall Adjusted EBITDA margin is the number to watch.",
+        "evidence": [
+          {
+            "quote": "Broadly, what we should look at is the overall Adjusted EBITDA margin, and a lot of the improvement we see there is on account of operating leverage.",
+            "page": 6,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "AI shopping agents",
+        "summary": "Analysts asked whether outside AI agents should be allowed on the platforms. Management said agent traffic is negligible in India, that it is open to it for now in order to learn, and that it has no plan to block it.",
+        "evidence": [
+          {
+            "quote": "In any case, in India, agentic commerce adoption is close to zero. We want to be prepared for all scenarios; if it does change, then we want to be there for our customers.",
+            "page": 6,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      }
+    ],
+    "dodged": [
+      {
+        "question": "Is 22-23% year-on-year growth in food delivery a fair number for the second half?",
+        "asked_by": "Abhisek Banerjee",
+        "why": "Management declined to comment on near-term food delivery growth.",
+        "evidence": [
+          {
+            "quote": "Abhisek, we won't be able to comment on that question, as you would appreciate.",
+            "page": 16,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "Does the better read on competition give more comfort on the FY29 Adjusted EBITDA guidance?",
+        "asked_by": "Manish Adukia",
+        "why": "Management maintained the guidance but would not say whether its confidence had changed.",
+        "evidence": [
+          {
+            "quote": "I would prefer the second option of your answer — no comments on that at this point.",
+            "page": 8,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "How does quick commerce growth compare across Delhi NCR, tier 1 and tier 2 cities on a sequential basis?",
+        "asked_by": "Abhisek Banerjee",
+        "why": "Management refused the split and offered only a general comment.",
+        "evidence": [
+          {
+            "quote": "Abhisek, we're not providing that breakup. But in general, we haven't seen any awkward trends over there.",
+            "page": 15,
+            "speaker": "Albinder Singh Dhindsa",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "What penetration has Blinkit reached in the top 8 cities, and is there a benchmark ratio other cities can catch up to?",
+        "asked_by": "Gaurav Rateria",
+        "why": "Management gave no penetration level or benchmark, only that large markets are still growing fast.",
+        "evidence": [
+          {
+            "quote": "We don't want to speculate on how large the top markets can be but suffice to say that whether you look at NOV growth or MTU growth, the larger markets are still growing at a very rapid pace.",
+            "page": 9,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      }
+    ]
+  },
+  "tone": {
+    "vs_last": "more_confident",
+    "explanation": "Last call, management called competition more predictable but was mostly explaining how it would hold its ground. This time it uses the same view to justify speeding up Blinkit store openings. It stays guarded on near-term food delivery growth and the FY29 profit goal.",
+    "evidence": [
+      {
+        "quote": "All that information and data help us feel more confident about reaccelerating expansion.",
+        "page": 7,
+        "speaker": "Akshant Goyal",
+        "verified": true,
+        "check_note": ""
+      }
+    ],
+    "verified": true,
+    "check_note": ""
+  },
+  "red_flags": [
+    {
+      "type": "margin_pressure",
+      "direction": "negative",
+      "text": "Food delivery investment is still rising while competition has increased, so management is not offering percentage margin expansion for the next 1 or 2 years.",
+      "evidence": [
+        {
+          "quote": "In both new customer acquisition as well as in driving frequency of our existing customer base, we have increased the amount of investments we have done consistently over the last few quarters, and that trend is likely to continue.",
+          "page": 3,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "It's hard to project or comment on margin trajectory every quarter but broadly, over the next 1 or 2 years, we expect the margins to remain flattish.",
+          "page": 3,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "not_discussed": [
+    "order_book",
+    "order_inflow",
+    "debt",
+    "utilisation"
+  ],
+  "check": {
+    "quotes": 33,
+    "quotes_verified": 33,
+    "pages_corrected": 0,
+    "items": 31,
+    "items_verified": 31
+  },
+  "read_at": "2026-12-14T10:54:25",
+  "model": "claude-opus-5-5"
+}

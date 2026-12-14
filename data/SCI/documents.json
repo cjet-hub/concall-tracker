@@ -1,0 +1,123 @@
+{
+  "ticker": "SCI",
+  "name": "Shipping Corporation of India",
+  "market": "IN",
+  "checked_at": "2026-12-14T10:47:28",
+  "quarters": {
+    "Q2FY27": {
+      "quarter": "Q2FY27",
+      "period_end": "2026-09-30",
+      "result_date": "2026-11-04",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/SCI1_04112026191407_Finalsd.pdf",
+        "source": "NSE",
+        "filed": "2026-11-04 19:19:00",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "none_published",
+      "notes": []
+    },
+    "Q1FY27": {
+      "quarter": "Q1FY27",
+      "period_end": "2026-06-30",
+      "result_date": "2026-08-06",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/SCI_06082026191038_Finalsd.pdf",
+        "source": "NSE",
+        "filed": "2026-08-06 19:15:29",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "none_published",
+      "notes": []
+    },
+    "Q4FY26": {
+      "quarter": "Q4FY26",
+      "period_end": "2026-03-31",
+      "result_date": "2026-05-08",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/SCI1_08052026200611_Finalsd.pdf",
+        "source": "NSE",
+        "filed": "2026-05-08 20:09:56",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/SCI1_11052026131707_Finalsd.pdf",
+        "source": "NSE",
+        "filed": "2026-05-11 13:17:35"
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://www.shipindia.com/upload/investorsubpage/transcript.pdf",
+        "source": "Screener",
+        "sha256": "0c5c1fe2cb74fd172096e21c9dbaa8dbb28ec656e4884c19e9341adb53e1db31",
+        "bytes": 465893,
+        "pages": 21,
+        "call_date": "2026-05-11",
+        "call_date_from": "printed on 21 of 21 pages",
+        "quarter_named": "Q4FY26",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q3FY26": {
+      "quarter": "Q3FY26",
+      "period_end": "2025-12-31",
+      "result_date": "2026-02-06",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/SCI_06022026200458_Binder1sd.pdf",
+        "source": "NSE",
+        "filed": "2026-02-06 20:07:14",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "not_checked",
+      "notes": []
+    },
+    "Q2FY26": {
+      "quarter": "Q2FY26",
+      "period_end": "2025-09-30",
+      "result_date": "2025-11-07",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/SCI1_07112025200849_finalforupload.pdf",
+        "source": "NSE",
+        "filed": "2025-11-07 20:10:37",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/SCI1_07112025223653_finalforupload.pdf",
+        "source": "NSE",
+        "filed": "2025-11-07 22:40:08"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q1FY26": {
+      "quarter": "Q1FY26",
+      "period_end": "2025-06-30",
+      "result_date": "2025-08-08",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/SCI1_08082025182054_finaloutcomesd.pdf",
+        "source": "NSE",
+        "filed": "2025-08-08 18:21:50",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "not_checked",
+      "notes": []
+    }
+  }
+}

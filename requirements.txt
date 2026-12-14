@@ -1,0 +1,3 @@
+# The viewer only. This is what the hosted site installs; the pipeline has requirements-pipeline.txt
+streamlit>=1.50
+pandas>=2.2

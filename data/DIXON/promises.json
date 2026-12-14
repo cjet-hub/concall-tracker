@@ -1,0 +1,672 @@
+{
+  "ticker": "DIXON",
+  "promises": [
+    {
+      "text": "Complete the Vivo joint venture transaction.",
+      "due_text": "within the next two months",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "our Vivo JV is going to get fructified and transaction concluded within the next two months.",
+          "page": 13,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P1",
+      "made": "Q1FY27",
+      "status": "delayed",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "delayed",
+          "note": "The deal was due to close within two months of the last call, but its commercial terms are still being finalised. No new closing date was given; production is now targeted from Q4.",
+          "evidence": [
+            {
+              "quote": "So the commercials for Vivo JV are still being finalized",
+              "page": 20,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            },
+            {
+              "quote": "So, the integration process is on. We target to start production from Q4 of the current fiscal.",
+              "page": 9,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start operations at the new Noida facility for the anchor customer.",
+      "due_text": "from Q3 of this fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "square feet facility in Noida with higher capacities for our anchor customer is almost completed. We expect the operations to commence from Q3 of this fiscal.",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P2",
+      "made": "Q1FY27",
+      "status": "on_track",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "on_track",
+          "note": "Construction is almost complete and the Q3 start is unchanged.",
+          "evidence": [
+            {
+              "quote": "Construction of a 1 million square feet facility in Noida with higher capacities has almost been completed, and we expect the operations to commence from Q3 of this fiscal.",
+              "page": 5,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start display module trials at the beginning of Q3 and mass production around the turn of Q4.",
+      "due_text": "end of Q3 and beginning of Q4 this fiscal year",
+      "due_quarter": "Q1FY28",
+      "evidence": [
+        {
+          "quote": "the trial will start from the beginning of Q3 and mass production to commence from end of Q3 and beginning of Q4 this fiscal year.",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P3",
+      "made": "Q1FY27",
+      "status": "delayed",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "delayed",
+          "note": "Notebook and automotive displays are now due for trials in December and production by Q4. Mobile displays have slipped: trials by March and commercial production early next year.",
+          "evidence": [
+            {
+              "quote": "The trial is going to happen by December and the commercial production will start by Q4.",
+              "page": 16,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            },
+            {
+              "quote": "As far as the mobile is concerned, there was some delay, but now the equipment has been shipped down",
+              "page": 16,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            },
+            {
+              "quote": "the trial should happen by March, and the commercial production should start early next year.",
+              "page": 16,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Make the Inventec joint venture factory in Chennai operational.",
+      "due_text": "by end of Q3 or early Q4 of the current fiscal",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "And this factory should become operational by end of Q3 or early Q4 of the current fiscal.",
+          "page": 10,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P4",
+      "made": "Q1FY27",
+      "status": "on_track",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "on_track",
+          "note": "Timing is unchanged, with trials expected in Q3.",
+          "evidence": [
+            {
+              "quote": "our joint venture with Inventec is going to get operationalized by Q3 end or Q4 of the current fiscal",
+              "page": 11,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start manufacturing SSDs.",
+      "due_text": "from Q3",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "will start manufacturing SSD from Q3 and also exploring other critical components such as power supplies and mechanicals",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P5",
+      "made": "Q1FY27",
+      "status": "on_track",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "on_track",
+          "note": "The lines are set up and customer trials are running; regular production was not confirmed.",
+          "evidence": [
+            {
+              "quote": "So, the lines for SSD has already been set up. The trials by the customers of our SSD solutions have been operationalized.",
+              "page": 11,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Begin exports of microwave backhaul radios.",
+      "due_text": "during the current fiscal year",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "Production of complex microwave backhaul radios for large global brand has scaled up successfully, and we expect to also commence exports of these products during the current fiscal year.",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P6",
+      "made": "Q1FY27",
+      "status": "on_track",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "on_track",
+          "note": "Production has scaled up and exports are still expected this fiscal year.",
+          "evidence": [
+            {
+              "quote": "Production of complex microwave backhaul radios for large global brands has scaled up successfully, and we also expect to export the same during the current fiscal.",
+              "page": 6,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Launch fully automatic front-loading washing machines.",
+      "due_text": "in Q3 of this fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "including fully automatic front-loading washing machine 9, which will be launched in Q3 of this fiscal.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P7",
+      "made": "Q1FY27",
+      "status": "on_track",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "on_track",
+          "note": "The Q3 launch at Tirupati is unchanged.",
+          "evidence": [
+            {
+              "quote": "front-loading washing machines in Q3 of the current fiscal in Tirupati.",
+              "page": 7,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start production of dishwashers and microwave ovens.",
+      "due_text": "in Q3 of this fiscal",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "track to start production of dishwashers and microwave ovens in Q3 of this fiscal.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P8",
+      "made": "Q1FY27",
+      "status": "delayed",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "delayed",
+          "note": "Moved from Q3 to Q4 without any explanation.",
+          "evidence": [
+            {
+              "quote": "We are entering into adjacent categories such as dishwashers and microwaves, ovens, which will be launched in Q4 of the current fiscal",
+              "page": 7,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start manufacturing side-by-side refrigerators.",
+      "due_text": "in a couple of months",
+      "due_quarter": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "We are going to be starting manufacturing side-by-side refrigerators in a couple of months.",
+          "page": 14,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P9",
+      "made": "Q1FY27",
+      "status": "delivered",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "delivered",
+          "note": "Production has started for a large brand.",
+          "evidence": [
+            {
+              "quote": "For a large brand now, we have started manufacturing side-by-side refrigerators",
+              "page": 8,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start lighting export deliveries to large retail chains in the U.S. and Germany.",
+      "due_text": "in Q2 and Q3 of this fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "We expect to start export deliveries to the largest retail chain in U.S. and Germany in Q2 and Q3 of this fiscal.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P10",
+      "made": "Q1FY27",
+      "status": "on_track",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "on_track",
+          "note": "The U.S. half is done. The German half looks less certain: it is described as still in discussion, although deliveries were due by Q3.",
+          "evidence": [
+            {
+              "quote": "We have commenced exports of strip lights to a large U.S. retail chain and expect to secure additional orders across the broad lighting portfolio and are also in discussion with a large German retailer chain.",
+              "page": 8,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start the new Chennai facility of the Rexxam joint venture, which makes PCBs for air conditioners.",
+      "due_text": "starting August '26",
+      "due_quarter": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "Our new facility in Chennai will be operational starting August '26 with expanded capacity to meet the demand of our anchor customer.",
+          "page": 7,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P11",
+      "made": "Q1FY27",
+      "status": "delivered",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "delivered",
+          "note": "Commercial production started in August as promised.",
+          "evidence": [
+            {
+              "quote": "Our new facility in Chennai started commercial production on August 26th with expanded capacities to meet increased demand for our end customers.",
+              "page": 9,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Launch the professional lighting range, including street and industrial lights.",
+      "due_text": "in the next six to eight months",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "We would be launching the professional range of street lights, blood light, industrial lights in the next six to eight months.",
+          "page": 14,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P12",
+      "made": "Q1FY27",
+      "status": "not_mentioned",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "not_mentioned",
+          "note": "Management spoke only of expanding outdoor lighting in the coming quarters; the professional range, street lights and industrial lights were not mentioned.",
+          "evidence": [],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Set up a presence in the Gwalior telecom manufacturing zone.",
+      "due_text": null,
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "It's 20 kilometers from ICD Malanpur. So we are going to be establishing our footprint there.",
+          "page": 21,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P13",
+      "made": "Q1FY27",
+      "status": "on_track",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "on_track",
+          "note": "The plan was restated, but with no date or sign of work starting.",
+          "evidence": [
+            {
+              "quote": "Our anchor role in upcoming Telecom manufacturing zone at Gwalior will position us at the center of an end-to-end design, manufacturing, and component ecosystem",
+              "page": 6,
+              "speaker": "Atul Lall",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start operations at the Longcheer joint venture.",
+      "due_text": "Q3 of the current financial year",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "Longcheer JV is expected to commence operation with Q3 of the current financial year.",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q2FY27-P1",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Start desktop production at the Chennai facility.",
+      "due_text": "in Q3 of this fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "Beyond laptops and all-in-ones in our Chennai facility, we have installed capacities for desktops with production starting in Q3 of this fiscal.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q2FY27-P2",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Start trials at the Gemtek optical transceiver joint venture, with commercial production next year.",
+      "due_text": "by Q4 of the current fiscal",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "To start with, the Gemtek JV, which we are trying to start the trials by Q4 of the current fiscal and commercial production next year",
+          "page": 15,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q2FY27-P3",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Start manufacturing multi-door French door refrigerators.",
+      "due_text": "from next month",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "we have started manufacturing side-by-side refrigerators and will start manufacturing multi-door French door refrigerators from next month.",
+          "page": 8,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q2FY27-P4",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Move mini-LED TVs fully to an ODM model.",
+      "due_text": "by Q3 of the current fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "We have initiated local mini-LED production and plan to transition fully to an ODM model by Q3 of the current fiscal based on the customer demand and market feedback.",
+          "page": 8,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q2FY27-P5",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Start exporting feature phones for Transsion.",
+      "due_text": "from next fiscal",
+      "due_quarter": "Q4FY28",
+      "evidence": [
+        {
+          "quote": "for Transsion, we will start exporting the feature phones from next fiscal.",
+          "page": 9,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q2FY27-P6",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Add complex optical platforms and industrial radio products to the telecom portfolio.",
+      "due_text": "starting next fiscal years",
+      "due_quarter": "Q4FY28",
+      "evidence": [
+        {
+          "quote": "Additionally, we will be adding complex optical platforms and industrial radio products to our portfolio starting next fiscal years.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q2FY27-P7",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    }
+  ]
+}

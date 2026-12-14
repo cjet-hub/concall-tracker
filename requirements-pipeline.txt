@@ -1,0 +1,5 @@
+# Needed on the laptop that runs the pipeline (the hosted viewer has its own requirements.txt)
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5
+pymupdf>=1.24

@@ -1,0 +1,193 @@
+{
+  "ticker": "CENTUM",
+  "promises": [
+    {
+      "text": "Demonstrate the first UHM helicopter radar prototypes to the customer and deliver the development order.",
+      "due_text": "in the next year",
+      "due_quarter": "Q4FY28",
+      "evidence": [
+        {
+          "quote": "we expect to have these first prototypes in the next year, successfully demonstrated to the customer and subsequently deliver the order",
+          "page": 12,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "on the UHM, at least, we've completed the first phase of the critical -- the design reviews and so on.",
+          "page": 12,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q1FY27-P1",
+      "made": "Q1FY27",
+      "status": "not_mentioned",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "not_mentioned",
+          "note": "The helicopter radar was not named. Management only said that design milestones were achieved on its radar programs in general.",
+          "evidence": [],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Complete the Virupaksha development orders.",
+      "due_text": "maybe in Q4 or Q1",
+      "due_quarter": "Q1FY28",
+      "evidence": [
+        {
+          "quote": "Virupaksha also, we are in the design of the product. We expect also to have those development orders completed maybe in Q4 or Q1.",
+          "page": 13,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q1FY27-P2",
+      "made": "Q1FY27",
+      "status": "not_mentioned",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "not_mentioned",
+          "note": "Virupaksha was not named. Management only said that design milestones were achieved on its radar programs in general.",
+          "evidence": [],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Make the first deliveries of the TACAN system.",
+      "due_text": "in the beginning of next year",
+      "due_quarter": "Q1FY28",
+      "evidence": [
+        {
+          "quote": "in the beginning of next year, we expect to have the first deliveries done.",
+          "page": 13,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "And with the TACAN system also, similar progress in terms of the delivery and the development.",
+          "page": 13,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q1FY27-P3",
+      "made": "Q1FY27",
+      "status": "not_mentioned",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "not_mentioned",
+          "note": "A second order for the system, worth about INR51 crores, was announced, but nothing was said about when first deliveries will happen.",
+          "evidence": [],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start construction of the new facility at KIADB Aerospace Park, Bengaluru.",
+      "due_text": "soon",
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "So this one, the design stage is complete, and we'll be starting the construction soon.",
+          "page": 14,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q1FY27-P4",
+      "made": "Q1FY27",
+      "status": "on_track",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "on_track",
+          "note": "Management says it is going ahead with a new facility, but did not name the site or say whether construction has started.",
+          "evidence": [
+            {
+              "quote": "embarking on a capex plan to establish a new facility more for the BTS business itself, and with the intent of establishing system-level capabilities.",
+              "page": 10,
+              "speaker": "Nikhil Mallavarapu",
+              "verified": true,
+              "check_note": ""
+            }
+          ],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Use up the remaining part of the INR35 crores of QIP money set aside for capex.",
+      "due_text": "this quarter",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "on the capex side, INR35 crores we've almost utilized in full, and that remaining amount also will get utilized this quarter.",
+          "page": 11,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q2FY27-P1",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Set up an assembly, integration and test facility for full satellites in the new plant.",
+      "due_text": null,
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "we have taken a decision that we will be establishing assembly integration test facility for full satellites in this new plant that we are setting up.",
+          "page": 15,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q2FY27-P2",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    }
+  ]
+}

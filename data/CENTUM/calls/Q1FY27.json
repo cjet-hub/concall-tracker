@@ -1,0 +1,931 @@
+{
+  "ticker": "CENTUM",
+  "name": "Centum Electronics",
+  "quarter": "Q1FY27",
+  "call_date": "2026-08-14",
+  "result_date": "2026-08-13",
+  "previous_call": null,
+  "compared_with": {},
+  "sources": {
+    "transcript": {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=de867b88-9779-46c4-a997-9d412f6523a1.pdf",
+      "page": null,
+      "sha256": "d7dffc727520b1eba7901191bad6cdf27e85298fe2ab6b1f69562ab3b08e8d78",
+      "pages": 16
+    },
+    "presentation": {
+      "url": "https://nsearchives.nseindia.in/corporate/CENTUME_13082026220105_EPIntimation.pdf",
+      "page": null
+    },
+    "press_release": null,
+    "results": {
+      "url": "https://nsearchives.nseindia.in/corporate/CENTUME_13082026174011_Outcome13082026.pdf",
+      "page": null
+    }
+  },
+  "participants": {
+    "management": [
+      "Nikhil Mallavarapu",
+      "Sundararajan Parthasarathy"
+    ],
+    "analysts": [
+      "Shahi Vijay",
+      "Prateek Shrivastava",
+      "Darshan Gala",
+      "Karan Sanwal",
+      "Alok Shah",
+      "Harish Subramanian",
+      "Deeya Jain",
+      "Vineet Khanna",
+      "Preet Gopani",
+      "Ashit Kothi"
+    ]
+  },
+  "summary": [
+    {
+      "text": "Q1 was a soft start by management's own account: stand-alone revenue grew about 11% to INR205 crores, with an EBITDA margin of 11.28%.",
+      "evidence": [
+        {
+          "quote": "registering a healthy growth of approximately 11% year-on-year. EBITDA for the quarter stood at INR23 crores, which translates into an EBITDA margin of 11.28%.",
+          "page": 5,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "the first quarter was somewhat muted compared with our expectations for the full year, both in terms of growth and margins.",
+          "page": 3,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "The overseas exit is largely done: the subsidiaries' operating businesses have been transferred and management expects no further liabilities from them.",
+      "evidence": [
+        {
+          "quote": "with the operating businesses now transferred and restructuring process substantially completed, we do not expect any further liabilities in relation to these subsidiaries.",
+          "page": 4,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "The stand-alone order book is about INR1,800 crores, up 31%, and Q1 order inflow was about INR360 crores, up about 70%.",
+      "evidence": [
+        {
+          "quote": "stand-alone order book of approximately INR1,800 crores, up 31% year-on-year and strong order inflow for the quarter stood at INR360 crores approximately, that grew by approximately 70% year-on-year",
+          "page": 6,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Management kept its target of about 25% revenue growth for FY27 and is aiming for a margin of about 13% or better, against about 12.5% last year.",
+      "evidence": [
+        {
+          "quote": "So we still maintain the similar trend of about 25% on the revenue growth for this year.",
+          "page": 12,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "And the margins, last year, we reported about 12.5%. We are aiming to move it up and above about 13%",
+          "page": 12,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "The main risk is timing: the full-year target relies on faster execution in later quarters, especially in the lumpy build-to-spec (BTS) business.",
+      "evidence": [
+        {
+          "quote": "we are confident that the stronger execution expected in the subsequent quarters will enable us to deliver against full year growth objectives.",
+          "page": 4,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "We have some quarterly variations because of the lumpy nature of this business and the contract.",
+          "page": 7,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "guidance": [
+    {
+      "key": "revenue_growth_current_year",
+      "metric": "revenue_growth",
+      "label": "Revenue growth, current year",
+      "value": "about 25%",
+      "period": "FY27",
+      "status": "new",
+      "note": "Q1 stand-alone growth was about 11%, so the target depends on later quarters.",
+      "evidence": [
+        {
+          "quote": "So we still maintain the similar trend of about 25% on the revenue growth for this year.",
+          "page": 12,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "revenue_growth_next_year",
+      "metric": "revenue_growth",
+      "label": "Revenue growth, next year",
+      "value": "about 25%",
+      "period": "FY28",
+      "status": "new",
+      "note": "Early view only; the CFO added that it is too early to comment on next year.",
+      "evidence": [
+        {
+          "quote": "we still maintain the similar trend of about 25% on the revenue growth for this year. And for next year also, that's the visibility that we see as of now.",
+          "page": 12,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "ebitda_margin",
+      "metric": "ebitda_margin",
+      "label": "Margin (taken as EBITDA margin)",
+      "value": "about 13%",
+      "period": "FY27",
+      "status": "new",
+      "note": "The CFO said only 'margins', without naming EBITDA. Next year's margin was described as stable or slightly better.",
+      "evidence": [
+        {
+          "quote": "And the margins, last year, we reported about 12.5%. We are aiming to move it up and above about 13%, and that could remain stable or slightly improve in the next year.",
+          "page": 12,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "semiconductor_equipment_revenue",
+      "metric": "revenue",
+      "label": "Semiconductor equipment revenue (EMS)",
+      "value": "USD25 million to USD30 million",
+      "period": "Coming 1 to 2 years",
+      "status": "new",
+      "note": "The CFO separately said this revenue could double or triple in the next 2 years.",
+      "evidence": [
+        {
+          "quote": "And we expect this to get to in the range of USD25 million to USD30 million in the coming 1 to 2 years.",
+          "page": 7,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "export_revenue_share",
+      "metric": "other",
+      "label": "Export share of revenue",
+      "value": "about 50% to 55% or even slightly higher",
+      "period": "Going forward",
+      "status": "new",
+      "note": "Given in reply to a question on the export and domestic split; little change is expected.",
+      "evidence": [
+        {
+          "quote": "I think it will still remain in the order of about 50% to 55% or even slightly higher, given the orders that we see",
+          "page": 12,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "new_aerospace_park_facility_capex",
+      "metric": "capex",
+      "label": "Capex for new KIADB Aerospace Park facility",
+      "value": "INR50 crores and INR70 crores",
+      "period": "Starting towards the end of FY28",
+      "status": "new",
+      "note": "High-level estimate of a range between the two figures, to be refined in next year's budget. No Centum Electronics spending on this facility is needed in FY27.",
+      "evidence": [
+        {
+          "quote": "high-level estimate is about, I can say, anywhere between INR50 crores and INR70 crores, but we'll get to know more as we do the budgeting for the next fiscal.",
+          "page": 14,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "plant machinery and so on, towards the end of next fiscal, the capex flow could start.",
+          "page": 14,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "export_bts_margin",
+      "metric": "other",
+      "label": "Export BTS margin",
+      "value": "20-plus percent",
+      "period": "Not specified",
+      "status": "new",
+      "note": "The type of margin was not specified. Export BTS is at an early, pre-order stage.",
+      "evidence": [
+        {
+          "quote": "No, I would say probably we're still targeting around that 20-plus percent, kind of, margin profile.",
+          "page": 14,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    }
+  ],
+  "key_numbers": [
+    {
+      "metric": "revenue",
+      "label": "Stand-alone revenue",
+      "value": "INR205 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "During the quarter, stand-alone revenue grew 11% year-on-year to INR205 crores",
+          "page": 4,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "ebitda_margin",
+      "label": "Stand-alone EBITDA margin",
+      "value": "11.28%",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "EBITDA for the quarter stood at INR23 crores, which translates into an EBITDA margin of 11.28%.",
+          "page": 5,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "profit",
+      "label": "Stand-alone profit after tax",
+      "value": "INR14 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Profit before tax stood at INR18 crores, while profit after tax stood at INR14 crores with a PAT margin of 6.59%.",
+          "page": 5,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue",
+      "label": "Consolidated revenue",
+      "value": "INR204 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Revenue from operations for the quarter stood at INR204 crores, representing a growth of approximately 14% year-on-year.",
+          "page": 6,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "profit",
+      "label": "Consolidated profit after tax from continuing operations",
+      "value": "INR11 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Profit from continuing operations after tax stood at INR11 crores and including the onetime gain",
+          "page": 6,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "order_book",
+      "label": "Stand-alone order book",
+      "value": "approximately INR1,800 crores",
+      "period": "Jun 2026",
+      "evidence": [
+        {
+          "quote": "We also closed the quarter with a stand-alone order book of approximately INR1,800 crores, up 31% year-on-year",
+          "page": 6,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "order_inflow",
+      "label": "Order inflow",
+      "value": "INR360 crores approximately",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "strong order inflow for the quarter stood at INR360 crores approximately, that grew by approximately 70% year-on-year",
+          "page": 6,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "order_inflow",
+      "label": "BTS order inflow",
+      "value": "INR120 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "which was mainly influenced by BTS registering a robust 150% year-on-year growth at INR120 crores.",
+          "page": 6,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "order_book",
+      "label": "BTS order book growth, year-on-year",
+      "value": "approximately 40%",
+      "period": "Jun 2026",
+      "evidence": [
+        {
+          "quote": "Revenue in the quarter was impacted by the project execution schedules, but our order book remained healthy and grew approximately 40% year-on-year.",
+          "page": 4,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue_growth",
+      "label": "EMS revenue growth, year-on-year",
+      "value": "20%",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "the revenue growing 20% year-on-year and order book expanding 23% year-on-year.",
+          "page": 4,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "order_book",
+      "label": "EMS order book growth, year-on-year",
+      "value": "23%",
+      "period": "Jun 2026",
+      "evidence": [
+        {
+          "quote": "the revenue growing 20% year-on-year and order book expanding 23% year-on-year.",
+          "page": 4,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue",
+      "label": "Semiconductor equipment revenue",
+      "value": "over INR100 crores",
+      "period": "FY26",
+      "evidence": [
+        {
+          "quote": "which was practically 0 in FY25 was in excess of USD10 million or over INR100 crores of revenue contribution in FY26.",
+          "page": 7,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "ebitda_margin",
+      "label": "Typical EMS EBITDA margin",
+      "value": "10%, 11%",
+      "period": "Current",
+      "evidence": [
+        {
+          "quote": "Typically, this being a cost-plus model. 10%, 11% is a fairly benchmark EBITDA margin.",
+          "page": 8,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "order_inflow",
+      "label": "Export order for complex test systems",
+      "value": "INR55-odd crores",
+      "period": "Recent win, date not stated",
+      "evidence": [
+        {
+          "quote": "roughly about, I think, INR55-odd crores order that we received from this export customer for this program.",
+          "page": 11,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "working_capital",
+      "label": "Share of advances coming from BTS",
+      "value": "About two-thirds",
+      "period": "Current",
+      "evidence": [
+        {
+          "quote": "majority of that is coming from the BTS segment only. About two-thirds is coming from the BTS.",
+          "page": 7,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "new_promises": [
+    {
+      "text": "Demonstrate the first UHM helicopter radar prototypes to the customer and deliver the development order.",
+      "due_text": "in the next year",
+      "due_quarter": "Q4FY28",
+      "evidence": [
+        {
+          "quote": "we expect to have these first prototypes in the next year, successfully demonstrated to the customer and subsequently deliver the order",
+          "page": 12,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "on the UHM, at least, we've completed the first phase of the critical -- the design reviews and so on.",
+          "page": 12,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q1FY27-P1"
+    },
+    {
+      "text": "Complete the Virupaksha development orders.",
+      "due_text": "maybe in Q4 or Q1",
+      "due_quarter": "Q1FY28",
+      "evidence": [
+        {
+          "quote": "Virupaksha also, we are in the design of the product. We expect also to have those development orders completed maybe in Q4 or Q1.",
+          "page": 13,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q1FY27-P2"
+    },
+    {
+      "text": "Make the first deliveries of the TACAN system.",
+      "due_text": "in the beginning of next year",
+      "due_quarter": "Q1FY28",
+      "evidence": [
+        {
+          "quote": "in the beginning of next year, we expect to have the first deliveries done.",
+          "page": 13,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "And with the TACAN system also, similar progress in terms of the delivery and the development.",
+          "page": 13,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q1FY27-P3"
+    },
+    {
+      "text": "Start construction of the new facility at KIADB Aerospace Park, Bengaluru.",
+      "due_text": "soon",
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "So this one, the design stage is complete, and we'll be starting the construction soon.",
+          "page": 14,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "CENTUM-Q1FY27-P4"
+    }
+  ],
+  "promise_updates": [],
+  "qa": {
+    "themes": [
+      {
+        "theme": "Semiconductor equipment ramp-up",
+        "summary": "Several analysts asked about customers, growth and competition. Management said products for one global OEM are in serial production, growth should be steep and then level off in 1 to 2 years, and the main competition is in Malaysia.",
+        "evidence": [
+          {
+            "quote": "that it will stabilize at a point in the next maybe 1 to 2 years, and then it should be fairly stable after that.",
+            "page": 9,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "We are their first major supplier in India. Our main competition is in Southeast Asia, basically in Malaysia.",
+            "page": 10,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "BTS growth and business mix",
+        "summary": "Asked whether the bigger BTS order book will speed up revenue and shift the mix, management expects strong full-year BTS growth but only a small shift from the 70-30 split.",
+        "evidence": [
+          {
+            "quote": "With the increased order intake that we've had, we expect to have clear strong revenue growth in the BTS business this year",
+            "page": 6,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "instead of 70-30 split, it may marginally be favorable towards the BTS side.",
+            "page": 11,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Whether the 25% growth target still holds",
+        "summary": "After a slower first quarter, analysts asked if growth could fall short of 25%. The CFO said the company is confident of reaching it, citing the order book and projects under execution.",
+        "evidence": [
+          {
+            "quote": "We are confident of reaching that 25% level, and we'll maintain that for now.",
+            "page": 11,
+            "speaker": "Sundararajan P.",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Defence and space programmes",
+        "summary": "Analysts asked for updates on space-based surveillance (SBS), Virupaksha, UHM and TACAN. Management said SBS orders have begun and the development programmes are progressing, with UHM serial orders still dependent on HAL.",
+        "evidence": [
+          {
+            "quote": "We have started to book some good orders from this program, and we expect in this year that we will have a very strong order intake coming from this program essentially.",
+            "page": 11,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "we will be waiting for HAL to look at the serial production quantities.",
+            "page": 12,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Export BTS opportunity",
+        "summary": "Asked about a global BTS customer mentioned at the AGM, management said it is an electronic warfare opportunity still under discussion, and that it likes export work because it is not always decided by lowest-price tender.",
+        "evidence": [
+          {
+            "quote": "this is a specific opportunity that we were talking about with regard to BTS for an export customer, specifically around electronic warfare.",
+            "page": 14,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Position against defence electronics competitors",
+        "summary": "Asked how it compares with companies such as Astra and Data Patterns, management said it is ahead in space, while some rivals have been in other areas for longer.",
+        "evidence": [
+          {
+            "quote": "One is there are areas that we are ahead compared to them in the space and so on. There are other areas where they have been in the business for",
+            "page": 15,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      }
+    ],
+    "dodged": [
+      {
+        "question": "Who are the semiconductor equipment customers, and has a large global player been signed?",
+        "asked_by": "Prateek Shrivastava",
+        "why": "Management confirmed one key global OEM but did not name it.",
+        "evidence": [
+          {
+            "quote": "we have a global OEM, one of these key global OEMs that we have added as a customer",
+            "page": 7,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "How big a business could global BTS become?",
+        "asked_by": "Preet Gopani",
+        "why": "Management declined to give a size, saying it was too early.",
+        "evidence": [
+          {
+            "quote": "So it's a little bit early to quantify what it could be in several years.",
+            "page": 14,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "How large is the opportunity from the space-based surveillance programme?",
+        "asked_by": "Alok Shah",
+        "why": "Management spoke of good orders and strong intake but gave no amount.",
+        "evidence": [
+          {
+            "quote": "We have started to book some good orders from this program, and we expect in this year that we will have a very strong order intake",
+            "page": 11,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "Where does the company stand against its major competitors in each area?",
+        "asked_by": "Ashit Kothi",
+        "why": "Management would not discuss specific companies and answered in general terms.",
+        "evidence": [
+          {
+            "quote": "I would not speak about specific company. I would say broadly, we have 2 businesses",
+            "page": 15,
+            "speaker": "Nikhil Mallavarapu",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      }
+    ]
+  },
+  "tone": {
+    "vs_last": "first_call",
+    "explanation": "First call read, so there is no comparison. Management admitted a muted quarter but was confident about the full year, and repeatedly asked investors to judge it on annual rather than quarterly results.",
+    "evidence": [
+      {
+        "quote": "we encourage investors to look at our performance and outlook on a full year basis.",
+        "page": 4,
+        "speaker": "Nikhil Mallavarapu",
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "quote": "We are confident of reaching that 25% level, and we'll maintain that for now.",
+        "page": 11,
+        "speaker": "Sundararajan P.",
+        "verified": true,
+        "check_note": ""
+      }
+    ],
+    "verified": true,
+    "check_note": ""
+  },
+  "red_flags": [
+    {
+      "type": "exit_or_sale",
+      "direction": "positive",
+      "text": "The company has exited its overseas subsidiaries. They left the accounts from 4 June 2026, and a court-appointed liquidator is handling the remaining wind-down.",
+      "evidence": [
+        {
+          "quote": "these entities ceased operating activities and were deconsolidated from our financial statements effective 4th of June 2026.",
+          "page": 4,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "appointed a judicial liquidator on 2nd July 2026 to oversee the remaining wind-down activities.",
+          "page": 4,
+          "speaker": "Nikhil Mallavarapu",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "one_off",
+      "direction": "negative",
+      "text": "Consolidated profit of INR106 crores is mostly a one-time gain of INR94 crores from removing the overseas subsidiaries from the accounts, so it does not reflect normal earnings.",
+      "evidence": [
+        {
+          "quote": "the financial statements reflect a onetime profit on deconsolidation of INR94 crores, while the remaining entities are now under liquidation proceedings.",
+          "page": 6,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "including the onetime gain arising out of the deconsolidation of the overseas subsidiaries, the consolidated profit after tax for the quarter stood at INR106 crores.",
+          "page": 6,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "margin_pressure",
+      "direction": "negative",
+      "text": "Q1 margins were hurt by a smaller contribution from BTS, so the full-year margin aim depends on BTS execution picking up.",
+      "evidence": [
+        {
+          "quote": "While margins during this quarter were impacted by a relatively lower contribution from the BTS business, we expect the revenue mix to improve",
+          "page": 5,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "other",
+      "direction": "negative",
+      "text": "The land for the planned new facility belongs to a private group company rather than Centum Electronics, so the terms between the two are worth checking.",
+      "evidence": [
+        {
+          "quote": "the land belongs to another group company, private limited company. So we don't have to invest anything from Centum Electronics in this year.",
+          "page": 14,
+          "speaker": "Sundararajan P.",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "not_discussed": [
+    "debt",
+    "utilisation"
+  ],
+  "check": {
+    "quotes": 58,
+    "quotes_verified": 58,
+    "pages_corrected": 0,
+    "items": 46,
+    "items_verified": 46
+  },
+  "read_at": "2026-12-14T10:08:55",
+  "model": "claude-opus-5-5"
+}

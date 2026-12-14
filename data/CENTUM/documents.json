@@ -1,0 +1,231 @@
+{
+  "ticker": "CENTUM",
+  "name": "Centum Electronics",
+  "market": "IN",
+  "checked_at": "2026-12-14T10:47:16",
+  "quarters": {
+    "Q2FY27": {
+      "quarter": "Q2FY27",
+      "period_end": "2026-09-30",
+      "result_date": "2026-11-04",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_04112026165926_OutcomeofBM4112026.pdf",
+        "source": "NSE",
+        "filed": "2026-11-04 17:10:11",
+        "matched_by": "results filing",
+        "sha256": "f86494603f2d5b7884528e93b45ba10918ef98f25238515784c076aedf0cbcbf",
+        "bytes": 7558645
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_04112026220009_EPIntimation41126.pdf",
+        "source": "NSE",
+        "filed": "2026-11-04 22:03:32",
+        "sha256": "f1fe3f03cfd872cee601d1820cd5a682be15f7acffb7aa349e04179d91a7ae52",
+        "bytes": 4856798
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_10112026190321_Intimation.pdf",
+        "source": "NSE",
+        "filed": "2026-11-10 19:04:45",
+        "sha256": "ee43fb3869ef3ab094b82383668ab9b812a88d3e8dae953048ceb50aafe7e393",
+        "bytes": 466003,
+        "pages": 17,
+        "call_date": "2026-11-05",
+        "call_date_from": "printed on 17 of 17 pages",
+        "quarter_named": "Q2FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q1FY27": {
+      "quarter": "Q1FY27",
+      "period_end": "2026-06-30",
+      "result_date": "2026-08-13",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_13082026174011_Outcome13082026.pdf",
+        "source": "NSE",
+        "filed": "2026-08-13 17:44:49",
+        "matched_by": "results filing",
+        "sha256": "3de8e219298b23449dbdf3e59d6c1927c13511a38742c29ec88e2d17fad04331",
+        "bytes": 6383943
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_13082026220105_EPIntimation.pdf",
+        "source": "NSE",
+        "filed": "2026-08-13 22:02:04",
+        "sha256": "b3d8b7ebda4f521f4d09a1c03ebe6e9de1dd6bc18a1300500ad2e6cc8f769c7c",
+        "bytes": 2288459
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=de867b88-9779-46c4-a997-9d412f6523a1.pdf",
+        "source": "Screener",
+        "sha256": "d7dffc727520b1eba7901191bad6cdf27e85298fe2ab6b1f69562ab3b08e8d78",
+        "bytes": 457529,
+        "pages": 16,
+        "call_date": "2026-08-14",
+        "call_date_from": "printed on 16 of 16 pages",
+        "quarter_named": "Q1FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q4FY26": {
+      "quarter": "Q4FY26",
+      "period_end": "2026-03-31",
+      "result_date": "2026-05-14",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_14052026233424_Outcome.pdf",
+        "source": "NSE",
+        "filed": "2026-05-14 23:35:00",
+        "matched_by": "results filing",
+        "sha256": "875bd39a185e46e98c670ada6692c62a4ae1600be14c49eaf5bba2373c200ad8",
+        "bytes": 12992597
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_15052026101007_EPQ426.pdf",
+        "source": "NSE",
+        "filed": "2026-05-15 10:10:23",
+        "sha256": "3ec96303e9b1888b9cb9482d0c445e2c91881a63f7cfce1d20b67ad57f6dc74a",
+        "bytes": 4019146
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_21052026191044_IntimationTranscript.pdf",
+        "source": "NSE",
+        "filed": "2026-05-21 19:12:29",
+        "sha256": "5bbe86fa8da284ccafb30c7c1ad43d245415a7a5025b4907ca5a5d0894699ed7",
+        "bytes": 3531018,
+        "pages": 17,
+        "call_date": "2026-05-15",
+        "call_date_from": "printed on 17 of 17 pages",
+        "quarter_named": "Q4FY26",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q3FY26": {
+      "quarter": "Q3FY26",
+      "period_end": "2025-12-31",
+      "result_date": "2026-02-14",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_14022026203517_OutcomeofBM.pdf",
+        "source": "NSE",
+        "filed": "2026-02-14 20:41:17",
+        "matched_by": "results filing",
+        "sha256": "4d6175d2adedbf7c7ed6579406670c103492a9e67d2e82c3cca49e202c332399",
+        "bytes": 6064320
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_15022026193019_EPIntimation.pdf",
+        "source": "NSE",
+        "filed": "2026-02-15 19:30:46",
+        "sha256": "9a855673f2aa1fac20b8724eb84c36b7988067d9f5dc45ea1b3b910f0410d8cb",
+        "bytes": 909118
+      },
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_14022026203517_OutcomeofBM.pdf",
+        "source": "NSE",
+        "filed": "2026-02-14 20:41:17",
+        "matched_by": "results filing",
+        "sha256": "4d6175d2adedbf7c7ed6579406670c103492a9e67d2e82c3cca49e202c332399",
+        "bytes": 6064320,
+        "page": 17,
+        "inside_results": true
+      },
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_20022026184842_Transcriptintimation.pdf",
+        "source": "NSE",
+        "filed": "2026-02-20 18:50:20",
+        "sha256": "a16e766a3eee9bad9136cf46086f6164f490476489fd5059d464752529c4ed78",
+        "bytes": 457692,
+        "pages": 19,
+        "call_date": "2026-02-16",
+        "call_date_from": "printed on 19 of 19 pages",
+        "quarter_named": "Q3FY26",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q2FY26": {
+      "quarter": "Q2FY26",
+      "period_end": "2025-09-30",
+      "result_date": "2025-11-11",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_11112025183550_OutcomeofBM.pdf",
+        "source": "NSE",
+        "filed": "2025-11-11 18:40:19",
+        "matched_by": "results filing",
+        "sha256": "a32035427314c84dd6852bdb184045ee6c985fbc8eeeb84e92346b914f6bd569",
+        "bytes": 9194282
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_12112025204153_EPIntimation.pdf",
+        "source": "NSE",
+        "filed": "2025-11-12 20:43:02",
+        "sha256": "f2e107d223b14ebc4525d37c6e4feb6eedeb94dc0018ba2e35cc351422886634",
+        "bytes": 852480
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_18112025185639_Transcriptintimation.pdf",
+        "source": "NSE",
+        "filed": "2025-11-18 18:56:52",
+        "sha256": "3639bbe1e6b60bec85994e41b3711f4d8965e677b9e0ef5656bace3fbbe2fab1",
+        "bytes": 509215,
+        "pages": 17,
+        "call_date": "2025-11-13",
+        "call_date_from": "stated near the start",
+        "quarter_named": "Q2FY26",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q1FY26": {
+      "quarter": "Q1FY26",
+      "period_end": "2025-06-30",
+      "result_date": "2025-08-05",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_05082025171040_OutcomeofBM.pdf",
+        "source": "NSE",
+        "filed": "2025-08-05 17:12:34",
+        "matched_by": "results filing",
+        "sha256": "2d3dcaf6451556b00bcab414d0fbd3f5b862dbe8df0b655206e6824c371d8a6c",
+        "bytes": 3512164
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_06082025133154_EPIntimation.pdf",
+        "source": "NSE",
+        "filed": "2025-08-06 13:32:07",
+        "sha256": "baa5678b51a8ad151b4f2ab7fa3e0c2e57ae2413a3364304b17effea96c3cc98",
+        "bytes": 997773
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/CENTUME_11082025190002_Intimation.pdf",
+        "source": "NSE",
+        "filed": "2025-08-11 19:01:27",
+        "sha256": "bd655ff9a5426b33f9659e363b5bf7f9e6640bb8c5e81b680b0fe2d84533e17b",
+        "bytes": 535208,
+        "pages": 20,
+        "call_date": "2025-08-06",
+        "call_date_from": "printed on 20 of 20 pages",
+        "quarter_named": "Q1FY26",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    }
+  }
+}

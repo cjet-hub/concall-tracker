@@ -1,0 +1,19 @@
+# Keys and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# Private working files: PDFs, full transcript text, headless run folders
+cache/
+jobs/
+logs/
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

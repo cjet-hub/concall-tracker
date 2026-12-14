@@ -1,0 +1,104 @@
+{
+  "ticker": "21STCENMGM",
+  "name": "21st Century Management Services Limited",
+  "market": "IN",
+  "checked_at": "2026-12-14T10:43:32",
+  "quarters": {
+    "Q2FY27": {
+      "quarter": "Q2FY27",
+      "period_end": "2026-09-30",
+      "result_date": "2026-10-29",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/21STCENMGM_29102026171914_21STCENMGMOUTCOMEBMON29102026.pdf",
+        "source": "NSE",
+        "filed": "2026-10-29 17:21:23",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "none_published",
+      "notes": []
+    },
+    "Q1FY27": {
+      "quarter": "Q1FY27",
+      "period_end": "2026-06-30",
+      "result_date": "2026-08-13",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/21STCENMGM_13082026163817_21STCENMGMOUTCOMEBMON13082026.pdf",
+        "source": "NSE",
+        "filed": "2026-08-13 16:40:52",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "none_published",
+      "notes": []
+    },
+    "Q4FY26": {
+      "quarter": "Q4FY26",
+      "period_end": "2026-03-31",
+      "result_date": "2026-05-27",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/21STCENMGM_27052026170044_21STCENMGMOUTCOMEBMON27052026.pdf",
+        "source": "NSE",
+        "filed": "2026-05-27 17:01:09",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "none_published",
+      "notes": []
+    },
+    "Q3FY26": {
+      "quarter": "Q3FY26",
+      "period_end": "2025-12-31",
+      "result_date": "2026-02-05",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/21STCENMGM_05022026161435_21STCENMGMOUTCOMEBMON05022026.pdf",
+        "source": "NSE",
+        "filed": "2026-02-05 16:16:04",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "none_published",
+      "notes": []
+    },
+    "Q2FY26": {
+      "quarter": "Q2FY26",
+      "period_end": "2025-09-30",
+      "result_date": "2025-11-07",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/21STCENMGM_07112025170302_21STCENMGMOUTCOMEBMON07112025.pdf",
+        "source": "NSE",
+        "filed": "2025-11-07 17:06:59",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "none_published",
+      "notes": []
+    },
+    "Q1FY26": {
+      "quarter": "Q1FY26",
+      "period_end": "2025-06-30",
+      "result_date": "2025-07-29",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/21STCENMGM_29072025170940_21STCENMGMOUTCOMEBMON29072025.pdf",
+        "source": "NSE",
+        "filed": "2025-07-29 17:10:51",
+        "matched_by": "results filing"
+      },
+      "presentation": null,
+      "press_release": null,
+      "transcript": null,
+      "status": "none_published",
+      "notes": []
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "ticker": "ETERNAL",
+  "promises": [
+    {
+      "text": "Share more detail on Nugget, the enterprise AI product business, after building the thesis for a couple more quarters.",
+      "due_text": "a couple of more quarters",
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "We want to take a couple of more quarters and build our thesis more strongly around this, and then we'll share more about this business going forward.",
+          "page": 13,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "ETERNAL-Q1FY27-P1",
+      "made": "Q1FY27",
+      "status": "not_mentioned",
+      "history": [
+        {
+          "quarter": "Q2FY27",
+          "status": "not_mentioned",
+          "note": "Nugget was named in passing as one of the enterprise AI bets, but management gave no new detail on it and did not refer to the promised disclosure. It said the next 12 months should show whether its AI products become meaningful. Only one of the 'couple of more quarters' has passed.",
+          "evidence": [],
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "last_update": "Q2FY27",
+      "overdue": false
+    },
+    {
+      "text": "Start adding Blinkit stores at a faster pace from the October-December 2026 quarter.",
+      "due_text": "starting OND",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "What we are saying here is that as we accelerate store addition, which is starting OND, we don't expect that to hit the margins in the short term.",
+          "page": 8,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "ETERNAL-Q2FY27-P1",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Launch dark.ai, the AI product for power users that is now in an internal pilot.",
+      "due_text": "a few months away from launch",
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "We are still a few months away from launch, so we'll see how the go-to-market is.",
+          "page": 5,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "ETERNAL-Q2FY27-P2",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    },
+    {
+      "text": "Release a much better version of the AI chat bot in the Zomato app.",
+      "due_text": "in the coming weeks and months",
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "But we are iterating on it, so you will see a much better product in the coming weeks and months.",
+          "page": 13,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "ETERNAL-Q2FY27-P3",
+      "made": "Q2FY27",
+      "status": "open",
+      "history": [],
+      "overdue": false
+    }
+  ]
+}

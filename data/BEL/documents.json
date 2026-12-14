@@ -1,0 +1,238 @@
+{
+  "ticker": "BEL",
+  "name": "Bharat Electronics",
+  "market": "IN",
+  "checked_at": "2026-12-14T10:47:20",
+  "quarters": {
+    "Q2FY27": {
+      "quarter": "Q2FY27",
+      "period_end": "2026-09-30",
+      "result_date": "2026-10-30",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_30102026165447_Lettersigned.pdf",
+        "source": "NSE",
+        "filed": "2026-10-30 17:02:28",
+        "matched_by": "results filing",
+        "sha256": "b2ee7cc3d677ea71251fb10b96de000f36876e37004c344d3e36a2677da080e1",
+        "bytes": 19658262
+      },
+      "presentation": null,
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_30102026165447_Lettersigned.pdf",
+        "source": "NSE",
+        "filed": "2026-10-30 17:02:28",
+        "matched_by": "results filing",
+        "sha256": "b2ee7cc3d677ea71251fb10b96de000f36876e37004c344d3e36a2677da080e1",
+        "bytes": 19658262,
+        "page": 16,
+        "inside_results": true
+      },
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_06112026145908_Lettersigned.pdf",
+        "source": "NSE",
+        "filed": "2026-11-06 15:01:42",
+        "sha256": "e1a642c14d7d6709b48a8656f15c9211bddfbe24dd33079410a8639c949e6a46",
+        "bytes": 1214110,
+        "pages": 33,
+        "call_date": "2026-11-03",
+        "call_date_from": "printed on 33 of 33 pages",
+        "quarter_named": "Q2FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q1FY27": {
+      "quarter": "Q1FY27",
+      "period_end": "2026-06-30",
+      "result_date": "2026-07-27",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_27072026160426_Lettersigned.pdf",
+        "source": "NSE",
+        "filed": "2026-07-27 16:06:24",
+        "matched_by": "results filing",
+        "sha256": "7f575541145ab25aec449d799a5b712a90f9be610480d9400c4c4bb5434bb16f",
+        "bytes": 8233170
+      },
+      "presentation": null,
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_27072026160426_Lettersigned.pdf",
+        "source": "NSE",
+        "filed": "2026-07-27 16:06:24",
+        "matched_by": "results filing",
+        "sha256": "7f575541145ab25aec449d799a5b712a90f9be610480d9400c4c4bb5434bb16f",
+        "bytes": 8233170,
+        "page": 11,
+        "inside_results": true
+      },
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_28072026140315_Lettersigned.pdf",
+        "source": "NSE",
+        "filed": "2026-07-28 14:03:25",
+        "sha256": "cc0efddac6115ef6a1adc6e4153cdbf2d1ddfd9cd61267c14dbaef8a495afacd",
+        "bytes": 5997343,
+        "pages": 21,
+        "call_date": "2026-07-27",
+        "call_date_from": "printed on 21 of 21 pages",
+        "quarter_named": "Q1FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q4FY26": {
+      "quarter": "Q4FY26",
+      "period_end": "2026-03-31",
+      "result_date": "2026-05-19",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_19052026151725_Letter_signed.pdf",
+        "source": "NSE",
+        "filed": "2026-05-19 15:23:04",
+        "matched_by": "results filing",
+        "sha256": "3ce4f00b6b89d825f05a2337f5238e947cd403a3865d493756768b4d0572c771",
+        "bytes": 14914561
+      },
+      "presentation": null,
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_19052026151725_Letter_signed.pdf",
+        "source": "NSE",
+        "filed": "2026-05-19 15:23:04",
+        "matched_by": "results filing",
+        "sha256": "3ce4f00b6b89d825f05a2337f5238e947cd403a3865d493756768b4d0572c771",
+        "bytes": 14914561,
+        "page": 24,
+        "inside_results": true
+      },
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_22052026120346_Letter_signed.pdf",
+        "source": "NSE",
+        "filed": "2026-05-22 12:04:53",
+        "sha256": "8e456a1d61aa0292ee487b23fedeb6d607c7023e7fe7d754664baa172ea77385",
+        "bytes": 7267429,
+        "pages": 21,
+        "call_date": "2026-05-20",
+        "call_date_from": "printed on 21 of 21 pages",
+        "quarter_named": "Q4FY26",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q3FY26": {
+      "quarter": "Q3FY26",
+      "period_end": "2025-12-31",
+      "result_date": "2026-01-28",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_28012026140350_FIN_Q3_signed.pdf",
+        "source": "NSE",
+        "filed": "2026-01-28 14:05:10",
+        "matched_by": "results filing",
+        "sha256": "6a047264acec4e127039c29e7aa1559045ead232a00c2e4c287998ef87c3561e",
+        "bytes": 8066711
+      },
+      "presentation": null,
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_28012026140350_FIN_Q3_signed.pdf",
+        "source": "NSE",
+        "filed": "2026-01-28 14:05:10",
+        "matched_by": "results filing",
+        "sha256": "6a047264acec4e127039c29e7aa1559045ead232a00c2e4c287998ef87c3561e",
+        "bytes": 8066711,
+        "page": 11,
+        "inside_results": true
+      },
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_29012026165726_Transcript_signed.pdf",
+        "source": "NSE",
+        "filed": "2026-01-29 16:58:21",
+        "sha256": "ae1a1625ac4a81890dcdf84258e954a0bcc8770eb472b1fcbfe764b09ec20191",
+        "bytes": 7381129,
+        "pages": 24,
+        "call_date": "2026-01-28",
+        "call_date_from": "printed on 24 of 24 pages",
+        "quarter_named": "Q3FY26",
+        "hard_to_read_pages": [
+          1
+        ]
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q2FY26": {
+      "quarter": "Q2FY26",
+      "period_end": "2025-09-30",
+      "result_date": "2025-10-31",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_31102025130019_Q2_2025-26_Signed.pdf",
+        "source": "NSE",
+        "filed": "2025-10-31 13:01:00",
+        "matched_by": "results filing",
+        "sha256": "619a9cf0860d4e4ed5ec6ec9b96865ac0514c676c5e9edb05d397856414fe011",
+        "bytes": 11595429
+      },
+      "presentation": null,
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_31102025130019_Q2_2025-26_Signed.pdf",
+        "source": "NSE",
+        "filed": "2025-10-31 13:01:00",
+        "matched_by": "results filing",
+        "sha256": "619a9cf0860d4e4ed5ec6ec9b96865ac0514c676c5e9edb05d397856414fe011",
+        "bytes": 11595429,
+        "page": 17,
+        "inside_results": true
+      },
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_04112025174322_Covering_Letter__transcript_of_con_call_Signed.pdf",
+        "source": "NSE",
+        "filed": "2025-11-04 17:48:24",
+        "sha256": "80b1399fd1860c6b37f802db061cf8acfb1e8a5eb7bfd207876fe68fff584c0c",
+        "bytes": 5957598,
+        "pages": 19,
+        "call_date": "2025-10-31",
+        "call_date_from": "printed on 19 of 19 pages",
+        "quarter_named": "Q2FY26",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q1FY26": {
+      "quarter": "Q1FY26",
+      "period_end": "2025-06-30",
+      "result_date": "2025-07-28",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_28072025160433_Financial_Results_Q1NEW.pdf",
+        "source": "NSE",
+        "filed": "2025-07-28 16:06:30",
+        "matched_by": "results filing",
+        "sha256": "0bce9c1c04d2bdf41e62e11b1b04c792abebff90a4c1a4c607a0e41c062e9c73",
+        "bytes": 8345217
+      },
+      "presentation": null,
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_28072025160433_Financial_Results_Q1NEW.pdf",
+        "source": "NSE",
+        "filed": "2025-07-28 16:06:30",
+        "matched_by": "results filing",
+        "sha256": "0bce9c1c04d2bdf41e62e11b1b04c792abebff90a4c1a4c607a0e41c062e9c73",
+        "bytes": 8345217,
+        "page": 12,
+        "inside_results": true
+      },
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/BEL_04082025170329_Covering_Letter__transcript_of_con_call_signed.pdf",
+        "source": "NSE",
+        "filed": "2025-08-04 17:05:06",
+        "sha256": "312933fb0189017337cc85ae70d56ad771f0712979ebe831766cc2caef9b5175",
+        "bytes": 5993820,
+        "pages": 21,
+        "call_date": "2025-07-30",
+        "call_date_from": "printed on 21 of 21 pages",
+        "quarter_named": "Q1FY26",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    }
+  }
+}

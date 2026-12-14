@@ -1,0 +1,1264 @@
+{
+  "ticker": "DIXON",
+  "name": "Dixon Technologies (India) Limited",
+  "quarter": "Q1FY27",
+  "call_date": "2026-07-31",
+  "result_date": "2026-07-31",
+  "previous_call": null,
+  "compared_with": {},
+  "sources": {
+    "transcript": {
+      "url": "https://nsearchives.nseindia.in/corporate/DIXON_05082026183904_EarningCallTranscriptQ1Intimation05082026F.pdf",
+      "page": null,
+      "sha256": "f693ad398dd3f7ce05de2b6eb0e20a4bfd06b690a1c9025c462271f493759504",
+      "pages": 21
+    },
+    "presentation": {
+      "url": "https://nsearchives.nseindia.in/corporate/DIXON_31072026154314_OutcomewithPPTJuly26.pdf",
+      "page": null
+    },
+    "press_release": null,
+    "results": {
+      "url": "https://nsearchives.nseindia.in/corporate/DIXON_31072026151810_Outcome31072026.pdf",
+      "page": null
+    }
+  },
+  "participants": {
+    "management": [
+      "Atul Lall",
+      "Saurabh Gupta"
+    ],
+    "analysts": [
+      "Aditya Bhartia",
+      "Sameet Sinha",
+      "Siddhartha Bera",
+      "Achal Lohade",
+      "Santhosh Seshadri",
+      "Rahul Agarwal",
+      "Bharat C. Shah",
+      "Ravi Swaminathan",
+      "Abhishek Ghosh",
+      "Nirransh Jain"
+    ]
+  },
+  "summary": [
+    {
+      "text": "Q1FY27 revenue was INR15,557 crores, with EBITDA of INR472 crores and PAT of INR218 crores, both before a fair value gain on the Aditya Infotech stake.",
+      "evidence": [
+        {
+          "quote": "Revenues for the quarter ended June 30, 2026, was INR15,557 crores.",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "for the quarter was INR472 crores. PAT after minority interest and excluding fair value gain on the stake held by Dixon in Aditya Infotech for the quarter is INR218 crores.",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Margins fell because the first mobile PLI incentive ended in March 2026 and higher input costs inflated selling prices.",
+      "evidence": [
+        {
+          "quote": "Operating margin for the quarter reflected temporary compression on account of expiry of Mobile PLI 1 in March '26 and from increased selling prices driven by elevated input costs",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Excluding Vivo, management expects full-year smartphone volumes close to last year's 32 million to 33 million despite a shrinking market.",
+      "evidence": [
+        {
+          "quote": "Our last year numbers were around 32 million, 33 million. We feel we should be somewhere close to that number.",
+          "page": 9,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "So here, Sameet, we are talking about the numbers without Vivo.",
+          "page": 9,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "The Vivo joint venture received its PN3 approval in July 2026 and is expected to add to revenue from Q3FY27.",
+      "evidence": [
+        {
+          "quote": "We received the PN3 approval for our JV with Vivo in July '26, and we are now working towards the consummation of the transaction. We expect the JV to commence operations and start reflecting in our revenues from Q3 of the current fiscal.",
+          "page": 4,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "The main risk is continued margin pressure from rising memory prices, with no improvement expected this year and recovery pushed to next year.",
+      "evidence": [
+        {
+          "quote": "So, the margin, there will always be margin pressure in this business. So we are not expecting a margin improvement from here onwards",
+          "page": 18,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "The current year. But definitely next year, the margins should start to improve.",
+          "page": 18,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "guidance": [
+    {
+      "key": "smartphone_volume_growth_next_quarter",
+      "metric": "volume",
+      "label": "Smartphone volume growth, quarter on quarter",
+      "value": "20% to 25%",
+      "period": "Q2FY27",
+      "status": "new",
+      "note": "Growth is Q2 over Q1; management described it as short-term visibility based on brand orders.",
+      "evidence": [
+        {
+          "quote": "manufacturing capabilities remain intact, and we expect 20% to 25% volume growth",
+          "page": 4,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "So quarter 2 against quarter 1, we are expecting a 20%, 25% kind of a growth.",
+          "page": 9,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "smartphone_volume_first_half",
+      "metric": "volume",
+      "label": "Smartphone volume, first half, excluding Vivo",
+      "value": "16 million, 16.5 million",
+      "period": "H1FY27",
+      "status": "new",
+      "note": "",
+      "evidence": [
+        {
+          "quote": "So, by the first half, we would be close to around 16 million, 16.5 million.",
+          "page": 9,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "smartphone_volume_full_year",
+      "metric": "volume",
+      "label": "Smartphone volume, full year, excluding Vivo",
+      "value": "close to last year's 32 million, 33 million",
+      "period": "FY27",
+      "status": "new",
+      "note": "Management later added that the second half depends on how the market pans out.",
+      "evidence": [
+        {
+          "quote": "Our last year numbers were around 32 million, 33 million. We feel we should be somewhere close to that number.",
+          "page": 9,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "operating_margin_current_year",
+      "metric": "ebitda_margin",
+      "label": "Operating margin direction, current year",
+      "value": "not expecting a margin improvement",
+      "period": "FY27",
+      "status": "new",
+      "note": "No percentage was given. Management separately expects Q Tech's own margins to improve each quarter.",
+      "evidence": [
+        {
+          "quote": "So we are not expecting a margin improvement from here onwards",
+          "page": 18,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "The current year. But definitely next year, the margins should start to improve.",
+          "page": 18,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "operating_margin_recovery",
+      "metric": "ebitda_margin",
+      "label": "Operating margin recovery",
+      "value": "restore operating margins from the next fiscal",
+      "period": "FY28",
+      "status": "new",
+      "note": "Tied to display and camera modules, mobile PLI 2 and ECMS; no percentage was given.",
+      "evidence": [
+        {
+          "quote": "along with participation in mobile PLI 2 and ECMS positions the company to drive absolute profit growth and restore operating margins from the next fiscal of '27, '28.",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "telecom_revenue",
+      "metric": "revenue",
+      "label": "Telecom revenue",
+      "value": "INR6,700 crores to INR7,000 crores",
+      "period": "FY27",
+      "status": "new",
+      "note": "Management also expects decent growth next year, without a number.",
+      "evidence": [
+        {
+          "quote": "we're going to be somewhere between INR6,700 crores to INR7,000 crores in this fiscal.",
+          "page": 20,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "smartphone_export_volume_addition",
+      "metric": "volume",
+      "label": "Additional smartphone export volume from two anchor customers",
+      "value": "15 million to 20 million",
+      "period": "In a couple of years",
+      "status": "new",
+      "note": "Described as potential under mobile PLI 2, whose detailed guidelines were still awaited.",
+      "evidence": [
+        {
+          "quote": "We feel that in a couple of years, that can add almost 15 million to 20 million to our numbers, additional quantity in a couple of years.",
+          "page": 10,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "smartphone_export_revenue_addition",
+      "metric": "revenue",
+      "label": "Additional smartphone export revenue from two anchor customers",
+      "value": "INR18,000 crores to INR20,000 crores",
+      "period": "In a couple of years",
+      "status": "new",
+      "note": "Revenue equivalent of the additional export volume.",
+      "evidence": [
+        {
+          "quote": "So which is an addition of almost INR18,000 crores to INR20,000 crores of revenue. That's what we look at with our two anchor partners.",
+          "page": 10,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "vivo_jv_revenue_start",
+      "metric": "timeline",
+      "label": "Vivo joint venture starts contributing to revenue",
+      "value": "from Q3 of the current fiscal",
+      "period": "Q3FY27",
+      "status": "new",
+      "note": "The transaction still had to be completed at the time of the call.",
+      "evidence": [
+        {
+          "quote": "We expect the JV to commence operations and start reflecting in our revenues from Q3 of the current fiscal.",
+          "page": 4,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "camera_module_capacity",
+      "metric": "other",
+      "label": "Q Tech camera module annual capacity",
+      "value": "70 million annually to 180 million to 190 million annually",
+      "period": "Over the next 15 to 18 months",
+      "status": "new",
+      "note": "",
+      "evidence": [
+        {
+          "quote": "We are expanding the capacities of camera module in subsidiary Q Tech, which is an ECMS beneficiary for smartphones from 70 million annually to 180 million to 190 million annually over the next 15 to 18 months",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "refrigerator_capacity",
+      "metric": "other",
+      "label": "Refrigerator capacity",
+      "value": "from 1.5 million to 3.2-odd million",
+      "period": "Q4FY27",
+      "status": "new",
+      "note": "Moments earlier management described the same expansion as reaching almost 3 million. The Q4 date is attached to the new product launches.",
+      "evidence": [
+        {
+          "quote": "deep freezers and mini coolers is going to be launched by Q4 of the current fiscal, expanding the capacity from 1.5 million to 3.2-odd million",
+          "page": 14,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "washing_machine_capacity_tirupati",
+      "metric": "other",
+      "label": "Washing machine capacity addition from new Tirupati facility",
+      "value": "from 0.6 million units per annum by another 0.3 million units per annum",
+      "period": "Q3FY27",
+      "status": "new",
+      "note": "The Q3 date appears to refer to the front-loading machine launch; no separate date was given for the full capacity.",
+      "evidence": [
+        {
+          "quote": "Tirupati will expand our capacities from 0.6 million units per annum by another 0.3 million units per annum, including fully automatic front-loading washing machine 9, which will be launched in Q3 of this fiscal.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    }
+  ],
+  "key_numbers": [
+    {
+      "metric": "revenue",
+      "label": "Total revenue",
+      "value": "INR15,557 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Revenues for the quarter ended June 30, 2026, was INR15,557 crores.",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "profit",
+      "label": "EBITDA, excluding fair value gain on Aditya Infotech stake",
+      "value": "INR472 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "EBITDA, excluding fair value gain on the stake held by Dixon Aditya Infotech Limited for the quarter was INR472 crores.",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "profit",
+      "label": "PAT after minority interest, excluding fair value gain on Aditya Infotech stake",
+      "value": "INR218 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "PAT after minority interest and excluding fair value gain on the stake held by Dixon in Aditya Infotech for the quarter is INR218 crores.",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue",
+      "label": "Mobile and other EMS revenue",
+      "value": "INR14,179 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Revenue for the quarter for mobile and other EMS business was INR14,179 crores with operating profit of INR373 crores.",
+          "page": 4,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "profit",
+      "label": "Mobile and other EMS operating profit",
+      "value": "INR373 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Revenue for the quarter for mobile and other EMS business was INR14,179 crores with operating profit of INR373 crores.",
+          "page": 4,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "volume",
+      "label": "Smartphone volume",
+      "value": "around 7.5 million",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Yes, that's right. We did around 7.5 million volumes for smartphone.",
+          "page": 11,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "order_book",
+      "label": "Smartphone order book for Q2, excluding Vivo",
+      "value": "9 million to 9.2 million",
+      "period": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "Now our order book for Q2 to be precise, is somewhere around 9 million to 9.2 million.",
+          "page": 9,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue",
+      "label": "Smartphone exports",
+      "value": "around INR1,100 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "So our current quarter export number was around INR1,100 crores.",
+          "page": 10,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue",
+      "label": "Telecom revenue",
+      "value": "INR2,100-odd crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Revenue for telecom was around closer to INR2,100-odd crores and IT hardware is somewhere around INR1,350-odd crores.",
+          "page": 11,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "ebitda_margin",
+      "label": "Telecom operating margin",
+      "value": "almost 5.1%",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "So our margins on telecom side in this quarter was almost 5.1% of operating margin.",
+          "page": 20,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue",
+      "label": "IT hardware revenue",
+      "value": "INR1,350-odd crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Revenue for telecom was around closer to INR2,100-odd crores and IT hardware is somewhere around INR1,350-odd crores.",
+          "page": 11,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue",
+      "label": "Consumer electronics (LED TVs and refrigerators) revenue",
+      "value": "INR987 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Consumer electronics, LED TVs and refrigerators revenues for the quarter under review was INR987 crores with an operating profit of INR58 crores.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "revenue",
+      "label": "Home appliances revenue",
+      "value": "INR382 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "the revenue for the quarter was INR382 crores and operating profit of INR32 crores.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "capex",
+      "label": "Capex",
+      "value": "INR335 crores",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "So our capex has been to the tune of INR335 crores.",
+          "page": 8,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "working_capital",
+      "label": "Working capital cycle",
+      "value": "negative five days",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Enhanced working capital discipline resulted in an optimal working capital cycle of negative five days.",
+          "page": 4,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "other",
+      "label": "Return on capital employed and return on equity",
+      "value": "34.1% and 23.4%",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "with return on capital employed and return on equity at 34.1% and 23.4%, respectively.",
+          "page": 4,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "new_promises": [
+    {
+      "text": "Complete the Vivo joint venture transaction.",
+      "due_text": "within the next two months",
+      "due_quarter": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "our Vivo JV is going to get fructified and transaction concluded within the next two months.",
+          "page": 13,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P1"
+    },
+    {
+      "text": "Start operations at the new Noida facility for the anchor customer.",
+      "due_text": "from Q3 of this fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "square feet facility in Noida with higher capacities for our anchor customer is almost completed. We expect the operations to commence from Q3 of this fiscal.",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P2"
+    },
+    {
+      "text": "Start display module trials at the beginning of Q3 and mass production around the turn of Q4.",
+      "due_text": "end of Q3 and beginning of Q4 this fiscal year",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "the trial will start from the beginning of Q3 and mass production to commence from end of Q3 and beginning of Q4 this fiscal year.",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P3"
+    },
+    {
+      "text": "Make the Inventec joint venture factory in Chennai operational.",
+      "due_text": "by end of Q3 or early Q4 of the current fiscal",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "And this factory should become operational by end of Q3 or early Q4 of the current fiscal.",
+          "page": 10,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P4"
+    },
+    {
+      "text": "Start manufacturing SSDs.",
+      "due_text": "from Q3",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "will start manufacturing SSD from Q3 and also exploring other critical components such as power supplies and mechanicals",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P5"
+    },
+    {
+      "text": "Begin exports of microwave backhaul radios.",
+      "due_text": "during the current fiscal year",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "Production of complex microwave backhaul radios for large global brand has scaled up successfully, and we expect to also commence exports of these products during the current fiscal year.",
+          "page": 5,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P6"
+    },
+    {
+      "text": "Launch fully automatic front-loading washing machines.",
+      "due_text": "in Q3 of this fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "including fully automatic front-loading washing machine 9, which will be launched in Q3 of this fiscal.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P7"
+    },
+    {
+      "text": "Start production of dishwashers and microwave ovens.",
+      "due_text": "in Q3 of this fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "track to start production of dishwashers and microwave ovens in Q3 of this fiscal.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P8"
+    },
+    {
+      "text": "Start manufacturing side-by-side refrigerators.",
+      "due_text": "in a couple of months",
+      "due_quarter": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "We are going to be starting manufacturing side-by-side refrigerators in a couple of months.",
+          "page": 14,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P9"
+    },
+    {
+      "text": "Start lighting export deliveries to large retail chains in the U.S. and Germany.",
+      "due_text": "in Q2 and Q3 of this fiscal",
+      "due_quarter": "Q3FY27",
+      "evidence": [
+        {
+          "quote": "We expect to start export deliveries to the largest retail chain in U.S. and Germany in Q2 and Q3 of this fiscal.",
+          "page": 6,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P10"
+    },
+    {
+      "text": "Start the new Chennai facility of the Rexxam joint venture, which makes PCBs for air conditioners.",
+      "due_text": "starting August '26",
+      "due_quarter": "Q2FY27",
+      "evidence": [
+        {
+          "quote": "Our new facility in Chennai will be operational starting August '26 with expanded capacity to meet the demand of our anchor customer.",
+          "page": 7,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P11"
+    },
+    {
+      "text": "Launch the professional lighting range, including street and industrial lights.",
+      "due_text": "in the next six to eight months",
+      "due_quarter": "Q4FY27",
+      "evidence": [
+        {
+          "quote": "We would be launching the professional range of street lights, blood light, industrial lights in the next six to eight months.",
+          "page": 14,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P12"
+    },
+    {
+      "text": "Set up a presence in the Gwalior telecom manufacturing zone.",
+      "due_text": null,
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "It's 20 kilometers from ICD Malanpur. So we are going to be establishing our footprint there.",
+          "page": 21,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "DIXON-Q1FY27-P13"
+    }
+  ],
+  "promise_updates": [],
+  "qa": {
+    "themes": [
+      {
+        "theme": "Mobile PLI 2 and exports",
+        "summary": "Analysts asked how the new scheme works and when it helps. Management understands it applies from 1 April 2026 on each brand's production above its FY26 base, so the benefit should come mainly from exports, which should start building in a couple of quarters. Final guidelines were still awaited.",
+        "evidence": [
+          {
+            "quote": "If the volume -- if the value of production goes beyond that '25-'26, specifically for that brand, as per our understanding, it becomes eligible for the PLI.",
+            "page": 13,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "we feel that in a couple of quarters, the export volume should start coming in, and they'll keep building up",
+            "page": 12,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Smartphone volumes in a falling market",
+        "summary": "Analysts tested whether volumes can hold while the market shrinks. Management pointed to market share gains and a firm order book for the first half, but was more guarded on the second half.",
+        "evidence": [
+          {
+            "quote": "However, you know that how the market is going to pan out, one has to wait and watch and see.",
+            "page": 17,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "Largely, Abhishek, it is -- we have taken market share because, as you know, the market will contract this year.",
+            "page": 18,
+            "speaker": "Saurabh Gupta",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Margins and the component business",
+        "summary": "Analysts asked when components would lift margins. Management said the benefit comes largely next year, as display only starts contributing from Q4 and needs time to ramp up.",
+        "evidence": [
+          {
+            "quote": "the component play would largely play out next year. Of course, Q Tech will start contributing, but it's contributed, but that's a small contribution as compared to the display, which will start coming from Q4",
+            "page": 18,
+            "speaker": "Saurabh Gupta",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Working capital increase",
+        "summary": "An analyst noted that cash had been absorbed by working capital. Management blamed strategic inventory bought as memory prices rose and payments to creditors after March, and called it temporary.",
+        "evidence": [
+          {
+            "quote": "there has been more working capital deployed for building certain inventories, strategic inventories because there were supply chain challenges because of the memory price hike.",
+            "page": 8,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Telecom and IT hardware growth",
+        "summary": "Analysts asked for revenue, growth and margins in these segments. IT hardware made about as much revenue in Q1 as in all of last year, at margins similar to mobile, while telecom was nearly flat on the previous quarter.",
+        "evidence": [
+          {
+            "quote": "Please appreciate in the first quarter, IT hardware numbers are approximately INR1,300-odd crores which we did in the whole year last year.",
+            "page": 20,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "Telecom is almost going to be flat as compared to last quarter.",
+            "page": 11,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Servers and longer-term capability",
+        "summary": "Analysts asked about servers, design and advanced engineering beyond consumer devices. Management is discussing general and data center servers with Inventec and is building skills through partnerships and university programs.",
+        "evidence": [
+          {
+            "quote": "we are in discussions with our partner for starting the servers, the general servers and also the data center servers.",
+            "page": 10,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "in Dixon, we need to acquire talent and build the capability of acquiring that knowledge and implement it on our shop floors",
+            "page": 15,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      }
+    ],
+    "dodged": [
+      {
+        "question": "Will Dixon keep a larger share of the PLI 2 incentives than it did under PLI 1?",
+        "asked_by": "Nirransh Jain",
+        "why": "Management declined to give any view on retention, which matters for how much of the incentive reaches profit.",
+        "evidence": [
+          {
+            "quote": "So that's slightly difficult responding to that question. We'll take it as it comes.",
+            "page": 19,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "Are Chinese approvals needed for the Vivo joint venture, as media reports suggest?",
+        "asked_by": "Rahul Agarwal",
+        "why": "Management repeated the closing timeline but did not say whether any Chinese approval is needed.",
+        "evidence": [
+          {
+            "quote": "our Vivo JV is going to get fructified and transaction concluded within the next two months.",
+            "page": 13,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "What was the EBITDA contribution from components in the first quarter?",
+        "asked_by": "Achal Lohade",
+        "why": "Management gave a figure of about INR500 crores for Q Tech without saying what it measured, gave no component EBITDA and deferred guidance.",
+        "evidence": [
+          {
+            "quote": "Q Tech is closer to INR500-odd crores. But I think it will take time for us to contribute meaningfully from this Q Tech component thing. So I think we'll be able to give a better guidance in the next couple of quarters.",
+            "page": 12,
+            "speaker": "Saurabh Gupta",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "Are the earlier IT hardware revenue targets for FY27 and FY28 on track, or is there upside?",
+        "asked_by": "Achal Lohade",
+        "why": "Management gave a number for telecom but only a general assurance for IT hardware.",
+        "evidence": [
+          {
+            "quote": "So that's the kind of growth. And it's going to be -- just keep on ramping up, please be rest assured.",
+            "page": 20,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "What is the update on the industrial EMS opportunity mentioned on the last call?",
+        "asked_by": "Sameet Sinha",
+        "why": "Management said it is pursuing opportunities but gave no product, partner, size or date.",
+        "evidence": [
+          {
+            "quote": "as I have shared with Mr. Bharat Shah also that we are aggressively pursuing some opportunities in this space.",
+            "page": 19,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "What are the plans in precision manufacturing?",
+        "asked_by": "Bharat C. Shah",
+        "why": "Management confirmed work is under way but openly declined to share details.",
+        "evidence": [
+          {
+            "quote": "Specifically in the area of precision engineering. Sorry, I'm not able to share more details.",
+            "page": 16,
+            "speaker": "Atul Lall",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      }
+    ]
+  },
+  "tone": {
+    "vs_last": "first_call",
+    "explanation": "Management was upbeat on growth, new products and the mobile PLI 2 scheme, but plainly cautious on margins for this year and guarded on second-half smartphone demand.",
+    "evidence": [
+      {
+        "quote": "We are extremely confident that there is no lack -- I mean, the runway for growth is extremely good.",
+        "page": 14,
+        "speaker": "Atul Lall",
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "quote": "So, the margin, there will always be margin pressure in this business.",
+        "page": 18,
+        "speaker": "Saurabh Gupta",
+        "verified": true,
+        "check_note": ""
+      }
+    ],
+    "verified": true,
+    "check_note": ""
+  },
+  "red_flags": [
+    {
+      "type": "margin_pressure",
+      "direction": "negative",
+      "text": "The first mobile PLI incentive expired in March 2026, which hurt Q1 profitability, and management expects no margin improvement this year.",
+      "evidence": [
+        {
+          "quote": "Operating margin for the quarter reflected temporary compression on account of expiry of Mobile PLI 1 in March '26",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "So we are not expecting a margin improvement from here onwards",
+          "page": 18,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "working_capital",
+      "direction": "negative",
+      "text": "Cash was tied up in extra inventory across several businesses and in paying creditors after March; management says this will correct over time.",
+      "evidence": [
+        {
+          "quote": "So we had to accumulate inventory across various verticals. And also, we had some extra cash if you see lying at the end of March, which was a floating cash, which had to be paid out to the creditors.",
+          "page": 8,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "supply_chain",
+      "direction": "negative",
+      "text": "Memory prices are expected to stay high or rise further, after already hurting smartphone and TV demand.",
+      "evidence": [
+        {
+          "quote": "We feel that the memory issue, the prices of memory will continue to go up or at least not come down.",
+          "page": 18,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "other",
+      "direction": "negative",
+      "text": "The Q Tech camera module business is adding less to margins than Dixon had expected, partly because of currency moves.",
+      "evidence": [
+        {
+          "quote": "It is adding to our margins, but not to the same potential as what we had thought.",
+          "page": 19,
+          "speaker": "Saurabh Gupta",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "one_off",
+      "direction": "negative",
+      "text": "The quarter included a fair value gain on the Aditya Infotech stake; management excluded it from the profit figures it quoted but did not state its size on the call.",
+      "evidence": [
+        {
+          "quote": "PAT after minority interest and excluding fair value gain on the stake held by Dixon in Aditya Infotech for the quarter is INR218 crores.",
+          "page": 3,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "regulatory_or_legal",
+      "direction": "positive",
+      "text": "The Vivo joint venture received its PN3 approval in July 2026, clearing a key step towards completing the deal.",
+      "evidence": [
+        {
+          "quote": "We received the PN3 approval for our JV with Vivo in July '26, and we are now working towards the consummation of the transaction.",
+          "page": 4,
+          "speaker": "Atul Lall",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "not_discussed": [
+    "order_inflow",
+    "debt",
+    "utilisation"
+  ],
+  "check": {
+    "quotes": 76,
+    "quotes_verified": 76,
+    "pages_corrected": 0,
+    "items": 65,
+    "items_verified": 65
+  },
+  "read_at": "2026-12-14T10:39:47",
+  "model": "claude-opus-5-5"
+}

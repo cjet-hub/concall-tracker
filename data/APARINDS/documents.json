@@ -1,0 +1,159 @@
+{
+  "ticker": "APARINDS",
+  "name": "Apar Industries",
+  "market": "IN",
+  "checked_at": "2026-12-14T10:47:24",
+  "quarters": {
+    "Q2FY27": {
+      "quarter": "Q2FY27",
+      "period_end": "2026-09-30",
+      "result_date": "2026-10-29",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102026134048_OutcomeQ2FY27.pdf",
+        "source": "NSE",
+        "filed": "2026-10-29 13:44:24",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102026141200_InvestorupdateQ2FY27.pdf",
+        "source": "NSE",
+        "filed": "2026-10-29 14:13:41"
+      },
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102026134745_OutcomeQ2FY27.pdf",
+        "source": "NSE",
+        "filed": "2026-10-29 13:48:06"
+      },
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_04112026181639_SubmissionofTranscript.pdf",
+        "source": "NSE",
+        "filed": "2026-11-04 18:18:43",
+        "sha256": "86df7f60e524ee2bbf5ab22fd01d86a6fdbf7fd421d7ecd6f7e60f4909e45134",
+        "bytes": 454391,
+        "pages": 24,
+        "call_date": "2026-10-29",
+        "call_date_from": "printed on 24 of 24 pages",
+        "quarter_named": "Q2FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q1FY27": {
+      "quarter": "Q1FY27",
+      "period_end": "2026-06-30",
+      "result_date": "2026-07-24",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_24072026124119_OutcomeofBoardmeeting.pdf",
+        "source": "NSE",
+        "filed": "2026-07-24 12:41:56",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_24072026131910_Earningscallupdate.pdf",
+        "source": "NSE",
+        "filed": "2026-07-24 13:35:41"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q4FY26": {
+      "quarter": "Q4FY26",
+      "period_end": "2026-03-31",
+      "result_date": "2026-05-28",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_28052026142649_OutcomeofBoardMeeting.pdf",
+        "source": "NSE",
+        "filed": "2026-05-28 14:27:59",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_28052026145725_IntimationofInvestorsUpdate.pdf",
+        "source": "NSE",
+        "filed": "2026-05-28 14:57:37"
+      },
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_28052026144035_OutcomeofBoardMeeting.pdf",
+        "source": "NSE",
+        "filed": "2026-05-28 14:40:53"
+      },
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q3FY26": {
+      "quarter": "Q3FY26",
+      "period_end": "2025-12-31",
+      "result_date": "2026-01-29",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29012026130207_OutcomeofBoardMeeting.pdf",
+        "source": "NSE",
+        "filed": "2026-01-29 13:06:48",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29012026133546_IntimationofInvestorUpdate.pdf",
+        "source": "NSE",
+        "filed": "2026-01-29 13:36:17"
+      },
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29012026131604_OutcomeofBoardMeeting.pdf",
+        "source": "NSE",
+        "filed": "2026-01-29 13:16:34"
+      },
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q2FY26": {
+      "quarter": "Q2FY26",
+      "period_end": "2025-09-30",
+      "result_date": "2025-10-29",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102025133102_OutcomeofBM.pdf",
+        "source": "NSE",
+        "filed": "2025-10-29 13:33:43",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102025152646_Investorupdate.pdf",
+        "source": "NSE",
+        "filed": "2025-10-29 15:27:37"
+      },
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102025133636_OutcomeofBM.pdf",
+        "source": "NSE",
+        "filed": "2025-10-29 13:37:46"
+      },
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q1FY26": {
+      "quarter": "Q1FY26",
+      "period_end": "2025-06-30",
+      "result_date": "2025-07-29",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29072025123538_OutcomeofBoardMeeting_q1fy26.pdf",
+        "source": "NSE",
+        "filed": "2025-07-29 12:39:51",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29072025131419_InvestorUpdateQ1FY26.pdf",
+        "source": "NSE",
+        "filed": "2025-07-29 13:15:00"
+      },
+      "press_release": {
+        "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29072025124415_OutcomeofBoardMeeting_q1fy26.pdf",
+        "source": "NSE",
+        "filed": "2025-07-29 12:44:48"
+      },
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    }
+  }
+}

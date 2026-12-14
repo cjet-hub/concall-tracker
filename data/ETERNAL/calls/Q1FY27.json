@@ -1,0 +1,592 @@
+{
+  "ticker": "ETERNAL",
+  "name": "Eternal (Zomato)",
+  "quarter": "Q1FY27",
+  "call_date": "2026-07-22",
+  "result_date": "2026-07-22",
+  "previous_call": null,
+  "compared_with": {},
+  "sources": {
+    "transcript": {
+      "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_29072026145100_TranscriptfilingJuly222026.pdf",
+      "page": null,
+      "sha256": "eac44f5a3e2845cc0201e1768ae741bbc92457704204411d439d0b226298d991",
+      "pages": 17
+    },
+    "presentation": {
+      "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_22072026150542_EternalSHLsigned.pdf",
+      "page": null
+    },
+    "press_release": null,
+    "results": {
+      "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_22072026145650_Eternalouctomesigned.pdf",
+      "page": null
+    }
+  },
+  "participants": {
+    "management": [
+      "Albinder Singh Dhindsa",
+      "Akshant Goyal",
+      "Kunal Swarup"
+    ],
+    "analysts": [
+      "Gaurav Malhotra",
+      "Vivek Maheshwari",
+      "Aditya Soman",
+      "Swapnil Potdukhe",
+      "Vijit Jain",
+      "Yogesh Aggarwal",
+      "Ankur Rudra",
+      "Abhisek Banerjee",
+      "Manish Adukia",
+      "Garima Mishra",
+      "Aditya Suresh",
+      "Ashwin Mehta"
+    ]
+  },
+  "summary": [
+    {
+      "text": "Management now expects quick commerce (Blinkit) long-term margins to land at the higher end of its earlier guided range, citing efficiency gains from larger stores and higher capex per store.",
+      "evidence": [
+        {
+          "quote": "we now have higher visibility on margins and we think at this point we're likely to end at the higher end of the range that we had guided earlier",
+          "page": 3,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Q1 was the most intense quarter of quick commerce competition so far, but management says rivals' moves are now more predictable and expects heavy discounting to fade.",
+      "evidence": [
+        {
+          "quote": "First quarter, so far, was the peak of competitive intensity that we have seen till date because the number of players is higher and everybody was more aggressive.",
+          "page": 4,
+          "speaker": "Albinder Singh Dhindsa",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "We expect this to not continue beyond the near future so we do think that this will come off.",
+          "page": 5,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Blinkit's growth should come from more orders rather than bigger baskets, as net average order value (NAOV) is expected to stay in the same range.",
+      "evidence": [
+        {
+          "quote": "That accounts for seasonality for Q1, and we broadly expect NAOVs to remain in the same range.",
+          "page": 6,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "Working capital needs are falling: net working capital days are down from 18 to 14 and management thinks they can reach 12, mainly because less inventory is needed.",
+      "evidence": [
+        {
+          "quote": "What has helped us reduce it from 18 to 14, and what we think will reduce it further to 12, is largely lower inventory days than we initially thought we would need to carry.",
+          "page": 12,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "text": "The main risk is that the return on capital case is still about the future, because EBIT margin is negative today and the business is still in heavy investment mode.",
+      "evidence": [
+        {
+          "quote": "Right now, of course, the EBIT margin is negative. There is no ROCE. We are all talking about future here.",
+          "page": 16,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "guidance": [
+    {
+      "key": "quick_commerce_long_term_ebitda_margin",
+      "metric": "ebitda_margin",
+      "label": "Quick commerce long-term margin",
+      "value": "6%",
+      "period": "Long term",
+      "status": "new",
+      "note": "Management said it expects the higher end of its earlier range; the 6% figure is from its later comment on smaller-city stores. No target year was given on the call.",
+      "evidence": [
+        {
+          "quote": "if that NOV is still profitable at 6% margin, then that increases the top line for us",
+          "page": 15,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        },
+        {
+          "quote": "we think at this point we're likely to end at the higher end of the range that we had guided earlier",
+          "page": 3,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "quick_commerce_capex_per_store",
+      "metric": "capex",
+      "label": "Quick commerce capex per store (including warehousing)",
+      "value": "lower than INR 2.5 crore",
+      "period": "Going forward",
+      "status": "new",
+      "note": "Measured over six months or longer, because warehouse spending is lumpy from quarter to quarter.",
+      "evidence": [
+        {
+          "quote": "and the capex per store for that period, you will find it is lower than INR 2.5 crore. We expect that to continue going forward.",
+          "page": 8,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "quick_commerce_net_working_capital_days",
+      "metric": "working_capital",
+      "label": "Quick commerce net working capital days",
+      "value": "12 days",
+      "period": "Steady state",
+      "status": "new",
+      "note": "No date given for reaching this level.",
+      "evidence": [
+        {
+          "quote": "The 12 days that we are saying here is a steady-state estimate right now.",
+          "page": 12,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    },
+    {
+      "key": "quick_commerce_naov",
+      "metric": "other",
+      "label": "Blinkit net average order value (NAOV)",
+      "value": "remain in the same range",
+      "period": "Going forward",
+      "status": "new",
+      "note": "Management said it might climb in Q3 because of seasonality.",
+      "evidence": [
+        {
+          "quote": "That accounts for seasonality for Q1, and we broadly expect NAOVs to remain in the same range.",
+          "page": 6,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "previous": null
+    }
+  ],
+  "key_numbers": [
+    {
+      "metric": "working_capital",
+      "label": "Quick commerce net working capital days",
+      "value": "14 days",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Currently, as we have mentioned in question five, we are at 14 days.",
+          "page": 12,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "profit",
+      "label": "EBIT margin (answer to a question on current ROCE)",
+      "value": "negative",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Right now, of course, the EBIT margin is negative. There is no ROCE.",
+          "page": 16,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "metric": "other",
+      "label": "Bistro kitchens added per quarter",
+      "value": "about 10-odd kitchens in a quarter",
+      "period": "Q1FY27",
+      "evidence": [
+        {
+          "quote": "Broadly, we are adding about 10-odd kitchens in a quarter, that's the pace of expansion there.",
+          "page": 7,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "new_promises": [
+    {
+      "text": "Share more detail on Nugget, the enterprise AI product business, after building the thesis for a couple more quarters.",
+      "due_text": "a couple of more quarters",
+      "due_quarter": null,
+      "evidence": [
+        {
+          "quote": "We want to take a couple of more quarters and build our thesis more strongly around this, and then we'll share more about this business going forward.",
+          "page": 13,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": "",
+      "id": "ETERNAL-Q1FY27-P1"
+    }
+  ],
+  "promise_updates": [],
+  "qa": {
+    "themes": [
+      {
+        "theme": "Quick commerce competition and discounting",
+        "summary": "Analysts asked whether competition has peaked and whether Blinkit must discount to grow. Management said rivals are mostly subsidising groceries and delivery fees, have little room to go deeper, and will struggle to keep customers won through discounts.",
+        "evidence": [
+          {
+            "quote": "We don't think that there is a lot of wiggle room for people to go much, much deeper than what they are currently doing because that would balloon losses fairly significantly.",
+            "page": 4,
+            "speaker": "Albinder Singh Dhindsa",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "There is no path to recovery or saying that they'll be able to retain those customers when they pull back the subsidies.",
+            "page": 4,
+            "speaker": "Albinder Singh Dhindsa",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Quick commerce margins, capex and return on capital",
+        "summary": "Analysts pressed on the higher margin outlook, why a better take rate did not reach contribution margin, and why capex per store rose faster than sales per store. Management confirmed an analyst's reading of a 4% long-term EBIT margin after ESOP costs and depreciation, agreed there is no near-term margin pressure to flag at this point, and said return on capital matters more than any single input.",
+        "evidence": [
+          {
+            "quote": "The more we invest, even if the margins fall, as long as the ROCE remains high, the absolute dollar of profit on the business will be more.",
+            "page": 15,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "Yes, there are ESOP expenses and there is depreciation. We are accounting for both of them.",
+            "page": 10,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Blinkit order value versus order frequency",
+        "summary": "Analysts asked why order value has slipped and why it will not rise as the range widens. Management said frequent customers place smaller orders and many added products are low value, while the customer's total spend should still rise.",
+        "evidence": [
+          {
+            "quote": "When we say NAOV is unlikely to increase despite assortment expansion, what we are saying is that a lot of assortment that we are adding is also low-NAOV assortment.",
+            "page": 14,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Food delivery growth and new low-price rivals",
+        "summary": "Analysts asked what is driving user growth and how Eternal is responding to Toing and Ownly. Management credited both new users and higher frequency, and said matching prices in selected markets has so far protected its share.",
+        "evidence": [
+          {
+            "quote": "So far, that's been enough to be able to make sure that we are able to defend and not lose share to these platforms.",
+            "page": 12,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "We've seen acceleration in new users that we've added to our platform in the last three or four quarters.",
+            "page": 6,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Working capital, payables and cash flow quality",
+        "summary": "Analysts asked about lower working capital days, a jump in payables and a tax refund that lifted operating cash flow. Management pointed to lower inventory days and business scale, not tougher terms with brands, and said the refund was not structural.",
+        "evidence": [
+          {
+            "quote": "Trade payables have increased because of the increase in the scale of the business. At this point, we are not necessarily trying to overoptimize on terms with brands.",
+            "page": 17,
+            "speaker": "Kunal Swarup",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "theme": "Newer businesses: Bistro and District",
+        "summary": "Analysts asked how the smaller businesses are progressing. Bistro is expanding cautiously until its economics are proven, while District still relies mainly on dining-out and movies.",
+        "evidence": [
+          {
+            "quote": "We'll be cautiously expanding for now, but at some point, it can accelerate once we are more confident about the business.",
+            "page": 7,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          },
+          {
+            "quote": "Today, dining-out and movies are the bigger categories. Amongst the newer ones, retail stores and events could be the more promising ones, but we are still early on that journey.",
+            "page": 15,
+            "speaker": "Kunal Swarup",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      }
+    ],
+    "dodged": [
+      {
+        "question": "Will Blinkit's Q2 volume growth be broadly in line with its historical Q2 range?",
+        "asked_by": "Swapnil Potdukhe",
+        "why": "Management declined to give any guidance for the quarter.",
+        "evidence": [
+          {
+            "quote": "Sorry, Swapnil, we don't want to comment on the quarter right now, no guidance on that.",
+            "page": 7,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "Is Blinkit regaining market share, or is the industry growing faster than expected?",
+        "asked_by": "Ankur Rudra",
+        "why": "Management called it speculative and moved to customer retention without giving a view on share.",
+        "evidence": [
+          {
+            "quote": "We don't know, it's speculative, Ankur. We are more focused on what we can rely on which is our data.",
+            "page": 11,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "How much of older customer cohorts' higher spending comes from order frequency and how much from order value?",
+        "asked_by": "Gaurav Malhotra",
+        "why": "Management does not share the split and gave only a direction.",
+        "evidence": [
+          {
+            "quote": "Gaurav, we don't share that data, but directionally, most of it is frequency growth.",
+            "page": 3,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "What exactly is the Nugget business doing?",
+        "asked_by": "Abhisek Banerjee",
+        "why": "Management gave a one-line description and put off further detail to later quarters.",
+        "evidence": [
+          {
+            "quote": "Abhisek, we'll share more about it in the coming quarters. We are still, in some ways, in a little bit of stealth mode here.",
+            "page": 13,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      },
+      {
+        "question": "How will productivity gains trend over the next few quarters or two to three years, and what drives them beyond cohorts maturing?",
+        "asked_by": "Aditya Suresh",
+        "why": "Management said everything is improving but gave no outlook and no ranking of the drivers.",
+        "evidence": [
+          {
+            "quote": "It's everything the business is about. Again, not sure if you have a specific question here, but otherwise, the answer is what I just said.",
+            "page": 17,
+            "speaker": "Akshant Goyal",
+            "verified": true,
+            "check_note": ""
+          }
+        ],
+        "verified": true,
+        "check_note": ""
+      }
+    ]
+  },
+  "tone": {
+    "vs_last": "first_call",
+    "explanation": "Management sounded confident on long-term quick commerce margins and its ability to plan through competition, while staying guarded on near-term growth and market share.",
+    "evidence": [
+      {
+        "quote": "That is what has become predictable and so we are able to more confidently plan our next few quarters on what we need to do.",
+        "page": 5,
+        "speaker": "Akshant Goyal",
+        "verified": true,
+        "check_note": ""
+      }
+    ],
+    "verified": true,
+    "check_note": ""
+  },
+  "red_flags": [
+    {
+      "type": "one_off",
+      "direction": "negative",
+      "text": "Operating cash flow this quarter was helped by a tax refund on earlier advance tax, which management says is not structural.",
+      "evidence": [
+        {
+          "quote": "We had deposited higher advance tax and there's a refund towards that. That's normal course of business and such things may come up once in a while going forward as well, but nothing structural.",
+          "page": 12,
+          "speaker": "Kunal Swarup",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "margin_pressure",
+      "direction": "negative",
+      "text": "Minimum wage increases in many states raised Blinkit's costs and were one reason a better take rate did not fully reach contribution margin.",
+      "evidence": [
+        {
+          "quote": "There was some increase in the cost of doing business in the quarter because there were a lot of states which implemented increase in minimum wage.",
+          "page": 7,
+          "speaker": "Albinder Singh Dhindsa",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "other",
+      "direction": "negative",
+      "text": "Management acknowledged that competition is causing some share shift in Blinkit's tier 1 cities, which lowers reported growth there.",
+      "evidence": [
+        {
+          "quote": "Although we are still seeing robust growth in our tier 1 cities, we think there is some share shift also which happens over there, which lowers the number that we end up seeing.",
+          "page": 10,
+          "speaker": "Albinder Singh Dhindsa",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    },
+    {
+      "type": "supply_chain",
+      "direction": "negative",
+      "text": "The LPG situation last quarter took some restaurants offline, which management says probably explains the slight dip in active restaurants on food delivery.",
+      "evidence": [
+        {
+          "quote": "it's a little bit of an impact from the LPG situation in the country last quarter because of which some restaurants went offline",
+          "page": 17,
+          "speaker": "Akshant Goyal",
+          "verified": true,
+          "check_note": ""
+        }
+      ],
+      "verified": true,
+      "check_note": ""
+    }
+  ],
+  "not_discussed": [
+    "order_book",
+    "order_inflow",
+    "debt",
+    "utilisation"
+  ],
+  "check": {
+    "quotes": 35,
+    "quotes_verified": 35,
+    "pages_corrected": 0,
+    "items": 29,
+    "items_verified": 29
+  },
+  "read_at": "2026-12-14T10:52:44",
+  "model": "claude-opus-5-5"
+}

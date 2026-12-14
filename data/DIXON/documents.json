@@ -1,0 +1,152 @@
+{
+  "ticker": "DIXON",
+  "name": "Dixon Technologies (India) Limited",
+  "market": "IN",
+  "checked_at": "2026-12-14T10:37:35",
+  "quarters": {
+    "Q2FY27": {
+      "quarter": "Q2FY27",
+      "period_end": "2026-09-30",
+      "result_date": "2026-10-30",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026160547_Outcome30102026.pdf",
+        "source": "NSE",
+        "filed": "2026-10-30 16:07:23",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026161836_OutcomewithPPT30102026.pdf",
+        "source": "NSE",
+        "filed": "2026-10-30 16:19:57"
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf",
+        "source": "NSE",
+        "filed": "2026-11-05 16:36:21",
+        "sha256": "4deece13445b61edc4734a1c17361d40b6ae2ef97a136a6ce211845435564829",
+        "bytes": 909626,
+        "pages": 24,
+        "call_date": "2026-10-30",
+        "call_date_from": "printed on 24 of 24 pages",
+        "quarter_named": "Q2FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q1FY27": {
+      "quarter": "Q1FY27",
+      "period_end": "2026-06-30",
+      "result_date": "2026-07-31",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_31072026151810_Outcome31072026.pdf",
+        "source": "NSE",
+        "filed": "2026-07-31 15:19:54",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_31072026154314_OutcomewithPPTJuly26.pdf",
+        "source": "NSE",
+        "filed": "2026-07-31 15:43:36"
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_05082026183904_EarningCallTranscriptQ1Intimation05082026F.pdf",
+        "source": "NSE",
+        "filed": "2026-08-05 18:39:16",
+        "sha256": "f693ad398dd3f7ce05de2b6eb0e20a4bfd06b690a1c9025c462271f493759504",
+        "bytes": 854456,
+        "pages": 21,
+        "call_date": "2026-07-31",
+        "call_date_from": "printed on 21 of 21 pages",
+        "quarter_named": "Q1FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q4FY26": {
+      "quarter": "Q4FY26",
+      "period_end": "2026-03-31",
+      "result_date": "2026-05-12",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_12052026155100_OutcomeofBoardMeeeting12052026WPPT.pdf",
+        "source": "NSE",
+        "filed": "2026-05-12 15:54:41",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_12052026160931_OutcomeofBoardMeeeting12052026WithPPT.pdf",
+        "source": "NSE",
+        "filed": "2026-05-12 16:13:57"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q3FY26": {
+      "quarter": "Q3FY26",
+      "period_end": "2025-12-31",
+      "result_date": "2026-01-29",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_29012026161222_Outcome29012026.pdf",
+        "source": "NSE",
+        "filed": "2026-01-29 16:16:32",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_29012026162518_OutcomewithPPTJan.pdf",
+        "source": "NSE",
+        "filed": "2026-01-29 16:26:27"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q2FY26": {
+      "quarter": "Q2FY26",
+      "period_end": "2025-09-30",
+      "result_date": "2025-10-17",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_17102025162051_Outcome.pdf",
+        "source": "NSE",
+        "filed": "2025-10-17 16:22:11",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_17102025164606_OutcomewithPPT.pdf",
+        "source": "NSE",
+        "filed": "2025-10-17 16:46:40"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q1FY26": {
+      "quarter": "Q1FY26",
+      "period_end": "2025-06-30",
+      "result_date": "2025-07-22",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_22072025160412_Outrcome22072025.pdf",
+        "source": "NSE",
+        "filed": "2025-07-22 16:07:04",
+        "matched_by": "results filing"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/DIXON_22072025161648_PPTwithOutcome.pdf",
+        "source": "NSE",
+        "filed": "2025-07-22 16:17:02"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    }
+  }
+}

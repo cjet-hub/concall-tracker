@@ -1,0 +1,152 @@
+{
+  "ticker": "ETERNAL",
+  "name": "Eternal (Zomato)",
+  "market": "IN",
+  "checked_at": "2026-12-14T10:51:26",
+  "quarters": {
+    "Q2FY27": {
+      "quarter": "Q2FY27",
+      "period_end": "2026-09-30",
+      "result_date": "2026-10-21",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_21102026152051_OutcomeSIGNED.pdf",
+        "source": "NSE",
+        "filed": "2026-10-21 15:22:31",
+        "matched_by": "board meeting on the day of the shareholder letter"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_21102026152512_SHLsigned.pdf",
+        "source": "NSE",
+        "filed": "2026-10-21 15:25:20"
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_27102026165119_Transcript_of_the_earnings_conference_call_September_2026signed.pdf",
+        "source": "NSE",
+        "filed": "2026-10-27 16:52:27",
+        "sha256": "9931c3faaf726bb02fb810dd4f5ac7736798429430675b7d53bc22687896c980",
+        "bytes": 369543,
+        "pages": 16,
+        "call_date": "2026-10-21",
+        "call_date_from": "stated near the start",
+        "quarter_named": "Q2FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q1FY27": {
+      "quarter": "Q1FY27",
+      "period_end": "2026-06-30",
+      "result_date": "2026-07-22",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_22072026145650_Eternalouctomesigned.pdf",
+        "source": "NSE",
+        "filed": "2026-07-22 15:03:27",
+        "matched_by": "board meeting on the day of the shareholder letter"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_22072026150542_EternalSHLsigned.pdf",
+        "source": "NSE",
+        "filed": "2026-07-22 15:05:51"
+      },
+      "press_release": null,
+      "press_checked": true,
+      "transcript": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_29072026145100_TranscriptfilingJuly222026.pdf",
+        "source": "NSE",
+        "filed": "2026-07-29 14:52:26",
+        "sha256": "eac44f5a3e2845cc0201e1768ae741bbc92457704204411d439d0b226298d991",
+        "bytes": 345572,
+        "pages": 17,
+        "call_date": "2026-07-22",
+        "call_date_from": "stated near the start",
+        "quarter_named": "Q1FY27",
+        "hard_to_read_pages": []
+      },
+      "status": "ready",
+      "notes": []
+    },
+    "Q4FY26": {
+      "quarter": "Q4FY26",
+      "period_end": "2026-03-31",
+      "result_date": "2026-04-28",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_28042026150911_Outcomesigned.pdf",
+        "source": "NSE",
+        "filed": "2026-04-28 15:14:24",
+        "matched_by": "board meeting on the day of the shareholder letter"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_28042026151721_SHLSigned.pdf",
+        "source": "NSE",
+        "filed": "2026-04-28 15:17:28"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q3FY26": {
+      "quarter": "Q3FY26",
+      "period_end": "2025-12-31",
+      "result_date": "2026-01-21",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_21012026154849_Outcomesigned.pdf",
+        "source": "NSE",
+        "filed": "2026-01-21 15:50:06",
+        "matched_by": "board meeting on the day of the shareholder letter"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_21012026155422_Shareholderslettersigned.pdf",
+        "source": "NSE",
+        "filed": "2026-01-21 15:54:31"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q2FY26": {
+      "quarter": "Q2FY26",
+      "period_end": "2025-09-30",
+      "result_date": "2025-10-16",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_16102025144621_EternalOutcomeofBoardmeetingSigned.pdf",
+        "source": "NSE",
+        "filed": "2025-10-16 14:51:58",
+        "matched_by": "board meeting on the day of the shareholder letter"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_16102025145909_Shareholderslettersigned.pdf",
+        "source": "NSE",
+        "filed": "2025-10-16 14:59:17"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    },
+    "Q1FY26": {
+      "quarter": "Q1FY26",
+      "period_end": "2025-06-30",
+      "result_date": "2025-07-21",
+      "results": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_21072025150050_ZomatoBoardOutcomeSigned.pdf",
+        "source": "NSE",
+        "filed": "2025-07-21 15:15:01",
+        "matched_by": "board meeting on the day of the shareholder letter"
+      },
+      "presentation": {
+        "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_21072025151833_ShareholderLetterSigned.pdf",
+        "source": "NSE",
+        "filed": "2025-07-21 15:18:39"
+      },
+      "press_release": null,
+      "transcript": null,
+      "status": "available",
+      "notes": []
+    }
+  }
+}
