@@ -2,6 +2,8 @@
 
 Search any company listed on India's NSE, and see what management said on its latest earnings calls: what changed in their guidance, which promises they kept, and which questions they avoided. Every claim comes with the exact quote and a link to the page it came from.
 
+**[See the live site](https://earningscall-tracker.streamlit.app/)**. It shows the companies analysed so far. If it's asleep, click the wake-up button and give it a minute.
+
 ![Guidance changes for one company, with the quote behind each one](docs/guidance.jpg)
 
 ## What it does
@@ -11,11 +13,11 @@ Search any company listed on India's NSE, and see what management said on its la
 - **Checks the reading.** A separate script looks up every quote in the transcript. Anything it can't find is marked "unverified" on the page.
 - **Shows the changes.** Guidance is marked new, raised, maintained, cut or quietly dropped. Promises are marked delivered, on track, delayed, missed or not mentioned.
 
-It also lists red flags, analyst themes, dodged questions, key numbers and how the tone moved since the last call.
+It also lists red flags, analyst themes, dodged questions, key numbers and how the tone moved since the last call. The viewer has light and dark modes and works on a phone.
 
 | Company page | Results season | On a phone |
 |---|---|---|
-| ![Company page](docs/company.jpg) | ![Results season table](docs/season.jpg) | ![Guidance across quarters on a phone](docs/phone.jpg) |
+| ![Company page](docs/company.jpg) | ![Results season table](docs/season.jpg) | ![Guidance changes on a phone](docs/phone.jpg) |
 
 ## How it works
 

@@ -1,6 +1,23 @@
+# Light and dark. Follows the device until the visitor presses the switch. viewer/parts.py has the matching colours.
 [theme]
-base = "light"
-primaryColor = "#1f5fbf"
+baseRadius = "10px"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#1d5fb8"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f8"
+textColor = "#1a212b"
+borderColor = "#dde2e9"
+linkColor = "#1d5fb8"
+
+[theme.dark]
+primaryColor = "#7db2f5"
+backgroundColor = "#14181e"
+secondaryBackgroundColor = "#1d232b"
+textColor = "#e4e8ee"
+borderColor = "#333c48"
+linkColor = "#8fbef8"
 
 [browser]
 gatherUsageStats = false

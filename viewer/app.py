@@ -10,7 +10,6 @@ import sys
 from datetime import date, datetime
 from pathlib import Path
 
-import pandas as pd
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -24,6 +23,7 @@ if LOCAL:
 
 st.set_page_config(page_title="Concall tracker", page_icon="📞", layout="centered")
 st.html(parts.CSS)
+st.html(parts.TOP, unsafe_allow_javascript=True)  # fixed text, see parts.TOP
 
 
 def analysed():
@@ -62,53 +62,56 @@ def search():
 
 # --- results season ------------------------------------------------------------------------
 STATUS = {"results_due": "Results due", "waiting": "Waiting", "ready": "Ready to read", "available": "Ready to read",
-          "none_published": "No transcript", "no_results": "No results found", "check_failed": "Could not check", "not_checked": "Not checked"}
+          "none_published": "No transcript published", "no_results": "No results found", "check_failed": "Could not check", "not_checked": "Not checked"}
 
 
-def season_row(ticker, quarter, known):
+def season_row(ticker, quarter):
     entry = ((store.read_json(store.documents_path(ticker)) or {}).get("quarters") or {}).get(quarter) or {}
-    saved = summary.calls(ticker)
-    call = next((c for c in saved if c["quarter"] == quarter), None)
-    status, way = STATUS.get(entry.get("status"), "Not checked"), "–"
-    if call:
-        status = "Done"
-        way = {"up": "▲ Up", "flat": "→ Flat", "down": "▼ Down", None: "–"}[summary.direction(call)[0]]
+    call = next((c for c in summary.calls(ticker) if c["quarter"] == quarter), None)
+    status = STATUS.get(entry.get("status"), "Not checked")
     if LOCAL:
         p = launch.progress(ticker)
         if p and p["state"] in ("queued", "running"):
             status = "Processing"
-    result = entry.get("result_date") or (call or {}).get("result_date")
-    return {"Ticker": ticker, "Company": known.get(ticker, ticker), "Results": date.fromisoformat(result) if result else None,
-            "Transcript": status, "Guidance": way, "Flags": len(summary.bad_flags(call)) if call else None,
-            "Missed": len(summary.missed(ticker)) if call else None}
+    return {"ticker": ticker, "results": entry.get("result_date") or (call or {}).get("result_date") or "", "status": status,
+            "way": summary.direction(call)[0] if call else None, "read": bool(call),
+            "flags": len(summary.bad_flags(call)) if call else -1, "missed": len(summary.missed(ticker)) if call else -1}
+
+
+SORTS = {"Latest results": lambda r: r["results"], "Guidance up first": lambda r: {"up": 3, "flat": 2, "down": 1}.get(r["way"], 0),
+         "Guidance down first": lambda r: {"down": 3, "flat": 2, "up": 1}.get(r["way"], 0),
+         "Most red flags": lambda r: r["flags"], "Most missed promises": lambda r: r["missed"]}
 
 
 def season():
     st.title("Results season")
     known, followed = names(), [s["ticker"] for s in store.watchlist()]
-    a, b = st.columns([1, 2], vertical_alignment="bottom")
-    quarter = a.selectbox("Quarter", Q.last_n(6, date.today()))
-    which = b.segmented_control("Companies", ["Watchlist", "All analysed"], default="Watchlist") or "Watchlist"
-    tickers = followed if which == "Watchlist" else analysed()
-    if not tickers:
+    row = st.container(horizontal=True, vertical_alignment="bottom")
+    quarter = row.selectbox("Quarter", Q.last_n(6, date.today()), width=118)
+    order = row.selectbox("Sort by", list(SORTS) + ["Name"], width=202)
+    which = row.segmented_control("Companies", ["Watchlist", "All analysed"], default="Watchlist") or "Watchlist"
+    rows = [season_row(t, quarter) for t in (followed if which == "Watchlist" else analysed())]
+    if not rows:
         return st.info("Nothing here yet.")
-    table = pd.DataFrame([season_row(t, quarter, known) for t in tickers])
-    for col in ("Flags", "Missed"):
-        table[col] = table[col].astype("Int64")
-    table["Results"] = pd.to_datetime(table["Results"])
-    colour = {"▲ Up": "color:#0b6b36;font-weight:600", "▼ Down": "color:#a3221a;font-weight:600"}
-    picked = st.dataframe(table.style.map(lambda v: colour.get(v, ""), subset=["Guidance"]), hide_index=True, width="stretch",
-                          on_select="rerun", selection_mode="single-row", key=f"season-{quarter}-{which}",
-                          column_order=["Ticker", "Guidance", "Flags", "Missed", "Transcript", "Results", "Company"],
-                          column_config={"Results": st.column_config.DateColumn(format="D MMM YY"),
-                                         "Flags": st.column_config.NumberColumn(help="Red flags on this call"),
-                                         "Missed": st.column_config.NumberColumn(help="Promises management has missed"),
-                                         "Ticker": st.column_config.TextColumn(pinned=True)})
-    st.caption("Tap a column heading to sort. Tick a row to open the company. Guidance: targets raised against targets cut or "
-               "quietly dropped. Flags: red flags on the call. Missed: promises management has missed. Waiting: results are out, the transcript is not.")
-    if picked.selection.rows:
-        open_company(table.iloc[picked.selection.rows[0]]["Ticker"])
-        st.rerun()
+    rows.sort(key=lambda r: known.get(r["ticker"], r["ticker"]).lower())
+    if order in SORTS:
+        rows.sort(key=SORTS[order], reverse=True)
+    st.caption(f"{sum(r['read'] for r in rows)} of {len(rows)} calls read for {quarter}")
+    for r in rows:
+        with st.container(key=f"row-{r['ticker']}"):
+            st.button(known.get(r["ticker"], r["ticker"]), key=f"open-{r['ticker']}", type="tertiary", on_click=open_company, args=(r["ticker"],))
+            when = f"results {date.fromisoformat(r['results']):%d %b %Y}" if r["results"] else "no results date"
+            if r["read"]:
+                label, kind = parts.DIRECTION[r["way"]]
+                tags = [("Guidance " + label if r["way"] else label, kind), (parts.count(r["flags"], "red flag"), "bad" if r["flags"] else "calm"),
+                        (parts.count(r["missed"], "missed promise"), "bad" if r["missed"] else "calm")]
+                if r["status"] == "Processing":
+                    tags.insert(0, ("Processing", "info"))
+            else:
+                tags = [(r["status"], "info" if r["status"] in ("Ready to read", "Processing") else "warn" if r["status"] == "Waiting" else "calm")]
+            show(f'<div class="muted">{parts.e(r["ticker"])}, {when}</div><div class="pills" style="margin-top:6px">{"".join(parts.pill(*x) for x in tags)}</div>')
+    st.caption("Guidance counts targets raised against targets cut or quietly dropped. Waiting means results are out but the transcript "
+               "is not. Ready to read means the transcript is there but has not been analysed.")
 
 
 # --- company --------------------------------------------------------------------------------
@@ -133,16 +136,16 @@ def controls(ticker, saved):
         st.caption(f"Last check, {datetime.fromtimestamp(p['beat']):%d %b %H:%M}: {p['message']}")
     stale = any(summary.is_stale(c, saved) for c in saved)
     followed = any(s["ticker"] == ticker for s in store.watchlist())
-    a, b, c = st.columns(3)
-    if a.button("Check for new calls" if saved else "Analyse latest 2 calls", type="secondary" if saved else "primary", width="stretch",
+    row = st.container(horizontal=True)
+    if row.button("Check for new calls" if saved else "Analyse latest 2 calls", type="secondary" if saved else "primary",
                 help=None if saved else "About 5 minutes. Uses your Claude plan."):
         launch.start(ticker, 2)
         st.rerun()
-    if saved and (len(saved) < 6 or stale) and b.button("Go deeper (6 quarters)", width="stretch",
-                                                       help="About 2 minutes per call. Later calls are re-read so they compare with the older ones."):
+    if saved and (len(saved) < 6 or stale) and row.button("Go deeper (6 quarters)",
+                                                         help="About 2 minutes per call. Later calls are re-read so they compare with the older ones."):
         launch.start(ticker, 6)
         st.rerun()
-    if c.button("Unfollow" if followed else "Follow", width="stretch", help="Followed companies are on the Results season page and are checked daily."):
+    if row.button("Unfollow" if followed else "Follow", help="Followed companies are on the Results season page and are checked daily."):
         launch.follow(ticker, not followed)
         names.clear()
         st.rerun()
@@ -157,7 +160,7 @@ def company(ticker):
     if LOCAL:
         controls(ticker, saved)
     if not saved:
-        if not LOCAL:
+        if not (LOCAL and launch.progress(ticker)):
             st.info("This company has not been analysed yet.")
         return
     by_quarter = {c["quarter"]: c for c in saved}
@@ -166,19 +169,18 @@ def company(ticker):
         quarter = st.segmented_control("Call", parts.newest_first(by_quarter), default=quarter, label_visibility="collapsed") or quarter
     call = by_quarter[quarter]
     sources = {q: c["sources"]["transcript"] for q, c in by_quarter.items()}
-    way, n = summary.direction(call)
+    promises = summary.promises(ticker)
     ok = call["check"]
     good = ok["quotes"] == ok["quotes_verified"]
     against = f", compared with {call['previous_call']}" if call.get("previous_call") else ""
-    show(f'<div class="facts">{parts.pill(*parts.DIRECTION[way])}{parts.pill(*parts.TONE[call["tone"]["vs_last"]])}'
-         f'{parts.pill(str(ok["quotes_verified"]) + " of " + str(ok["quotes"]) + " quotes verified", "calm" if good else "warn")}</div>'
-         f'<div class="muted">{parts.e(ticker)} {parts.e(quarter)} call on {date.fromisoformat(call["call_date"]):%d %b %Y}{parts.e(against)}</div>'
-         f'{parts.links(call)}')
+    show(f'<div class="muted">{parts.e(ticker)} {parts.e(quarter)} call on {date.fromisoformat(call["call_date"]):%d %b %Y}{parts.e(against)}</div>'
+         + parts.tiles(call, summary.direction(call), len(summary.bad_flags(call)), len(summary.missed(ticker)), len(promises))
+         + f'<div class="pills">{parts.pill(str(ok["quotes_verified"]) + " of " + str(ok["quotes"]) + " quotes verified", "good" if good else "warn")}'
+         f'{parts.links(call)}</div>')
     if summary.is_stale(call, saved):
         st.warning("Older calls were read after this one, so its comparisons are out of date."
                    + (" “Go deeper” will finish the update." if LOCAL else ""))
     show("<h3>In 60 seconds</h3>" + parts.summary(call))
-    promises = summary.promises(ticker)
     tabs = st.tabs(["Guidance", f"Promises ({len(promises)})", "Q&A", f"Red flags ({len(summary.bad_flags(call))})", "Tone", "Numbers"])
     with tabs[0]:
         show(parts.guidance_changes(call, sources))
